@@ -1,35 +1,21 @@
 proxies:
-- name: RU - zhuhai.uk 01
+- name: EE - zhuhai.uk 01
   type: vless
-  server: vps3.nemnogogo.com
-  port: 443
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  server: 31.58.212.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   udp: true
-  network: grpc
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: true
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: NL - zhuhai.uk 01
-  type: vless
-  server: 153.56.231.73
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  tls: true
-  servername: 717252g.nl8.h1clayd.click
-  client-fingerprint: firefox
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
   skip-cert-verify: true
   reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - RU - zhuhai.uk 01
-  - NL - zhuhai.uk 01
+  - EE - zhuhai.uk 01
