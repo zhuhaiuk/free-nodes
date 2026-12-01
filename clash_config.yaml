@@ -5,201 +5,183 @@ log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
 - name: US - zhuhai.uk
-  type: http
-  server: fan.596189.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: fan.596189.xyz
-  skip-cert-verify: true
-- name: TH - zhuhai.uk
-  type: socks5
-  server: 82.47.152.174
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 192.204.15.135
-  port: 42000
-  username: X3s3JteD
-  password: mpbK00Pl
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 87.84.49.245
-  port: 62000
-  username: ks878449260d
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: NL - zhuhai.uk
-  type: http
-  server: 84.17.47.148
-  port: 9002
-  tls: true
-  sni: 84.17.47.148
-  skip-cert-verify: true
-- name: IL - zhuhai.uk
-  type: http
-  server: 62.90.77.30
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 62.90.77.30
-  skip-cert-verify: true
-- name: HK - zhuhai.uk
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: IL - zhuhai.uk 02
-  type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: LV - zhuhai.uk
-  type: http
-  server: 185.219.159.15
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: CZ - zhuhai.uk
-  type: http
-  server: 203.25.108.72
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: MX - zhuhai.uk
-  type: socks5
-  server: 144.225.47.8
-  port: 42000
-  username: Tek2x6av
-  password: DJy1T0dt
-- name: JP - zhuhai.uk
   type: vless
-  server: 139.162.91.228
+  server: piracy-android.video-streams.org
   port: 443
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
+  uuid: 909259b0-0a30-4ef5-bfd8-5ffe5d99cb56
   tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
+  servername: piracy-android.video-streams.org
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: "/ws"
     headers:
-      Host: itunes.apple.com
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
+      Host: piracy-android.video-streams.org
+- name: IT - zhuhai.uk
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: US - zhuhai.uk 02
   type: http
-  server: 138.199.35.220
+  server: fan.226278.xyz
+  port: 443
+  tls: true
+  sni: fan.226278.xyz
+  skip-cert-verify: true
+- name: NL - zhuhai.uk
+  type: http
+  server: 84.17.47.146
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: ID - zhuhai.uk
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 82.47.152.113
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: IT - zhuhai.uk 02
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NL - zhuhai.uk 02
   type: http
-  server: 103.86.116.118
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: HK - zhuhai.uk 02
-  type: http
-  server: 119.28.24.235
-  port: 3128
-  tls: true
-  sni: 119.28.24.235
-  skip-cert-verify: true
-- name: DK - zhuhai.uk
-  type: http
-  server: 185.245.84.50
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 03
-  type: http
-  server: 38.28.185.152
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: HK - zhuhai.uk 03
-  type: vless
-  server: free.fugui.lol
-  port: 54075
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  flow: xtls-rprx-vision
-  tls: true
-  servername: swdist.apple.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-- name: US - zhuhai.uk 04
-  type: http
-  server: fan.596189.xyz
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 05
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  sni: 24.142.229.178
-  skip-cert-verify: true
-- name: US - zhuhai.uk 06
-  type: http
-  server: fan.365747.xyz
-  port: 443
+  server: 84.17.47.149
+  port: 9002
   username: 'null'
   password: 'null'
   tls: true
-- name: US - zhuhai.uk 07
-  type: http
-  server: 138.199.35.201
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  sni: 138.199.35.201
   skip-cert-verify: true
-- name: JP - zhuhai.uk 02
-  type: http
-  server: 133.18.200.207
-  port: 343
-  tls: true
-  skip-cert-verify: true
-- name: PH - zhuhai.uk
+- name: TH - zhuhai.uk 02
   type: socks5
-  server: 103.18.230.167
+  server: 151.246.109.158
   port: 42000
-  username: upnti4lz
-  password: 1ivrel5u
-- name: US - zhuhai.uk 08
+  username: AJ3d9gJw
+  password: 1pB7HV6u
+- name: US - zhuhai.uk 03
+  type: vmess
+  server: 45.78.77.108
+  port: 443
+  uuid: 6b3eca6b-e9d9-4fe3-843a-c39a6f63a087
+  alterId: 0
+  cipher: auto
+- name: AU - zhuhai.uk
+  type: socks5
+  server: crisp.bringyour.com
+  port: 7165
+  username: 06H2R7PP0LAH4IUSK5F09PS1MLM5ER1POIV5V444P4UH55IO8MFABQV3TO
+  password: x
+- name: FR - zhuhai.uk
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  skip-cert-verify: true
+- name: DE - zhuhai.uk
+  type: http
+  server: 158.173.154.2
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 144.225.47.161
+  port: 42000
+  username: Tek2x6av
+  password: DJy1T0dt
+- name: EE - zhuhai.uk
+  type: vless
+  server: 31.58.212.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+- name: TH - zhuhai.uk 03
+  type: socks5
+  server: 102.129.139.224
+  port: 42000
+  username: 6ymFhLgB
+  password: wJEDdr08
+- name: US - zhuhai.uk 04
+  type: http
+  server: 138.199.35.218
+  port: 9002
+  tls: true
+  sni: 138.199.35.218
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
   type: http
   server: 138.199.35.219
   port: 9002
   username: 'null'
   password: None
   tls: true
-  sni: 138.199.35.219
   skip-cert-verify: true
-- name: KR - zhuhai.uk
+- name: EE - zhuhai.uk 02
+  type: vless
+  server: 31.58.212.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  servername: frames.larchstatic.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+- name: TH - zhuhai.uk 04
   type: socks5
-  server: 121.169.46.116
-  port: 1090
-- name: KR - zhuhai.uk 02
+  server: 82.47.152.44
+  port: 42000
+  username: userLjVB
+  password: Ks4Iab43
+- name: TH - zhuhai.uk 05
+  type: socks5
+  server: 87.84.49.206
+  port: 62000
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+- name: HK - zhuhai.uk
   type: http
-  server: 152.69.230.221
+  server: 202.85.53.25
   port: 443
   tls: true
   skip-cert-verify: true
+- name: IT - zhuhai.uk 03
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: JP - zhuhai.uk
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: JP - zhuhai.uk 02
+  type: socks5
+  server: 103.248.150.50
+  port: 42000
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 59.11.209.162
+  port: 1080
+- name: KR - zhuhai.uk 02
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: T2clM0QlM0Q6T2clM0QlM0Q=
 - name: SG - zhuhai.uk
   type: socks5
   server: 66.80.2.252
@@ -212,18 +194,6 @@ proxies:
   port: 443
   tls: true
   skip-cert-verify: true
-- name: IT - zhuhai.uk
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: IT - zhuhai.uk 02
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: DE - zhuhai.uk 03
   type: ss
   server: 47.254.170.95
@@ -279,36 +249,33 @@ proxy-groups:
   proxies:
   - DIRECT
   - US - zhuhai.uk
-  - TH - zhuhai.uk
-  - TH - zhuhai.uk 02
-  - TH - zhuhai.uk 03
-  - NL - zhuhai.uk
-  - IL - zhuhai.uk
-  - HK - zhuhai.uk
-  - IL - zhuhai.uk 02
-  - LV - zhuhai.uk
-  - CZ - zhuhai.uk
-  - MX - zhuhai.uk
-  - JP - zhuhai.uk
+  - IT - zhuhai.uk
   - US - zhuhai.uk 02
-  - ID - zhuhai.uk
-  - HK - zhuhai.uk 02
-  - DK - zhuhai.uk
+  - NL - zhuhai.uk
+  - TH - zhuhai.uk
+  - IT - zhuhai.uk 02
+  - NL - zhuhai.uk 02
+  - TH - zhuhai.uk 02
   - US - zhuhai.uk 03
-  - HK - zhuhai.uk 03
+  - AU - zhuhai.uk
+  - FR - zhuhai.uk
+  - DE - zhuhai.uk
+  - MX - zhuhai.uk
+  - EE - zhuhai.uk
+  - TH - zhuhai.uk 03
   - US - zhuhai.uk 04
   - US - zhuhai.uk 05
-  - US - zhuhai.uk 06
-  - US - zhuhai.uk 07
+  - EE - zhuhai.uk 02
+  - TH - zhuhai.uk 04
+  - TH - zhuhai.uk 05
+  - HK - zhuhai.uk
+  - IT - zhuhai.uk 03
+  - JP - zhuhai.uk
   - JP - zhuhai.uk 02
-  - PH - zhuhai.uk
-  - US - zhuhai.uk 08
   - KR - zhuhai.uk
   - KR - zhuhai.uk 02
   - SG - zhuhai.uk
   - SG - zhuhai.uk 02
-  - IT - zhuhai.uk
-  - IT - zhuhai.uk 02
   - DE - zhuhai.uk 03
   - IT - zhuhai.uk 01
   - EE - zhuhai.uk 01
