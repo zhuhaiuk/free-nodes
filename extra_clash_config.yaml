@@ -1,4 +1,26 @@
 proxies:
+- name: DE - zhuhai.uk 03
+  type: ss
+  server: 47.254.170.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: IT - zhuhai.uk 01
+  type: vless
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: glyphs.larchstatic.com
+  client-fingerprint: firefox
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
 - name: EE - zhuhai.uk 01
   type: vless
   server: 31.58.212.76
@@ -14,8 +36,23 @@ proxies:
   reality-opts:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
+- name: RU - zhuhai.uk 01
+  type: vless
+  server: vps3.nemnogogo.com
+  port: 443
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  udp: true
+  network: grpc
+  tls: true
+  servername: vps3.nemnogogo.com
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
+  - DE - zhuhai.uk 03
+  - IT - zhuhai.uk 01
   - EE - zhuhai.uk 01
+  - RU - zhuhai.uk 01
