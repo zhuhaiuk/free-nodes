@@ -1,26 +1,60 @@
 proxies:
-- name: IT - zhuhai.uk 01
+- name: US - zhuhai.uk 04
   type: vless
-  server: 217.60.57.76
+  server: 172.96.192.167
   port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
+    short-id: c9de415d4fbfe49f
+- name: ES - zhuhai.uk 01
+  type: vless
+  server: 145.249.109.248
+  port: 443
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: glyphs.larchstatic.com
+  servername: mcsp.67resserv67.info
   client-fingerprint: firefox
   reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-- name: DE - zhuhai.uk 01
-  type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+- name: PL - zhuhai.uk 01
+  type: vless
+  server: 48.102.216.95
+  port: 8444
+  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
   udp: true
-- name: US - zhuhai.uk 03
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.samsung.com
+  client-fingerprint: edge
+  reality-opts:
+    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
+    short-id: b4c823
+- name: ES - zhuhai.uk 02
+  type: vless
+  server: mcsp.67resserv67.info
+  port: 443
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mcsp.67resserv67.info
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+- name: US - zhuhai.uk 01
   type: vless
   server: 153.56.230.6
   port: 443
@@ -35,10 +69,34 @@ proxies:
     short-id: bd8f712209a9c283
   grpc-opts:
     grpc-service-name: 99f2107b03f8
+- name: DE - zhuhai.uk 02
+  type: ss
+  server: 47.254.183.65
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: NL - zhuhai.uk 02
+  type: vless
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - IT - zhuhai.uk 01
-  - DE - zhuhai.uk 01
-  - US - zhuhai.uk 03
+  - US - zhuhai.uk 04
+  - ES - zhuhai.uk 01
+  - PL - zhuhai.uk 01
+  - ES - zhuhai.uk 02
+  - US - zhuhai.uk 01
+  - DE - zhuhai.uk 02
+  - NL - zhuhai.uk 02
