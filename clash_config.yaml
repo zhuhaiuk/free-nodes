@@ -4,207 +4,211 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: US - zhuhai.uk
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-213.109.191.255
-  password: jxheu7wm7uyi
-  tls: true
-- name: US - zhuhai.uk 02
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-178.171.15.39
-  password: xevvyfokhp9c
-  tls: true
 - name: NL - zhuhai.uk
   type: http
-  server: 84.17.47.123
+  server: 84.17.47.124
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 03
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.48.94
-  password: pxcq0elxyl75
-  tls: true
-- name: US - zhuhai.uk 04
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-91.108.220.3
-  password: 8h8yiwjh7k1k
-  tls: true
-  sni: brd.superproxy.io
-- name: US - zhuhai.uk 05
-  type: http
-  server: 66.153.187.90
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 06
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-158.46.131.99
-  password: pxcq0elxyl75
-  tls: true
-- name: JP - zhuhai.uk
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
+- name: EE - zhuhai.uk
+  type: vless
+  server: 13.141.36.164
   port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   tls: true
-  sni: jpgmo102-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: US - zhuhai.uk 07
+  servername: ea3933t.fi1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: 8bb8b79f1b956c75
+- name: FR - zhuhai.uk
   type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_1334c3fc-zone-isp_proxy1-ip-92.112.19.185
-  password: xevvyfokhp9c
-  tls: true
-- name: PH - zhuhai.uk
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-194.104.4.52
-  password: 8ajed28p064z
-  tls: true
-- name: NL - zhuhai.uk 02
-  type: http
-  server: 84.17.47.126
-  port: 9002
+  server: 80.124.109.22
+  port: 8090
+  username: 'null'
+  password: 'null'
   tls: true
   skip-cert-verify: true
 - name: DE - zhuhai.uk
   type: http
-  server: 158.173.154.5
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: SG - zhuhai.uk
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-31.204.27.15
-  password: 0ze683s1spvu
-  tls: true
-- name: US - zhuhai.uk 08
-  type: http
-  server: 107.151.238.27
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  skip-cert-verify: true
-- name: KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
-- name: US - zhuhai.uk 09
-  type: http
-  server: 38.28.193.71
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 10
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-91.108.222.72
-  password: pxcq0elxyl75
-  tls: true
-  sni: brd.superproxy.io
-- name: US - zhuhai.uk 11
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_bea31264-zone-isp_proxy2-ip-178.171.9.72
-  password: orhe4lvain4n
-  tls: true
-  sni: brd.superproxy.io
-- name: US - zhuhai.uk 12
-  type: http
-  server: 138.199.35.206
+  server: 158.173.154.1
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: US - zhuhai.uk 13
+- name: DE - zhuhai.uk 02
   type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.18.162
-  password: wxm83mqupmpl
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
   tls: true
-- name: US - zhuhai.uk 14
+  sni: a7acacbe.acsnet.co
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 03
   type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-193.160.74.111
-  password: vrplcn1125fs
+  server: 193.233.75.115
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-- name: US - zhuhai.uk 15
+  sni: 193.233.75.115
+  skip-cert-verify: true
+- name: JP - zhuhai.uk
+  type: hysteria2
+  server: 38.47.105.5
+  port: 8443
+  password: vps_hy2_password_2026
+  sni: bing.com
+  skip-cert-verify: true
+- name: US - zhuhai.uk
   type: http
-  server: 138.199.35.206
+  server: 138.199.35.209
   port: 9002
   username: 'null'
   password: None
   tls: true
   skip-cert-verify: true
-- name: BR - zhuhai.uk
+- name: IN - zhuhai.uk
+  type: vless
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: "/c54a815e676d9acc"
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: HK - zhuhai.uk
+  type: anytls
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  skip-cert-verify: true
+- name: CN - zhuhai.uk
+  type: vmess
+  server: 106.15.107.224
+  port: 54321
+  uuid: f4587104-415d-468a-b50f-3b9d22d3386d
+  alterId: 0
+  cipher: auto
+  network: http
+- name: FR - zhuhai.uk 02
+  type: http
+  server: 80.124.109.22
+  port: 8090
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 80.124.109.22
+  skip-cert-verify: true
+- name: CA - zhuhai.uk
+  type: hysteria2
+  server: 66.154.102.29
+  port: 8444
+  password: Hy2@66.154.102.29#Secure
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: FR - zhuhai.uk 03
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- name: US - zhuhai.uk 02
+  type: socks5
+  server: disp.oxylabs.io
+  port: 8001
+  username: user-disp_7bfce1e5
+  password: Elysia20009=
+- name: US - zhuhai.uk 03
   type: http
   server: brd.superproxy.io
   port: 44445
-  username: brd-customer-hl_2bd1cb46-zone-isp_proxy2-ip-85.28.36.102
-  password: hx3bf8theckm
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-75.153.114.210
+  password: 8ad5eunh3y35
   tls: true
-- name: TW - zhuhai.uk
-  type: anytls
-  server: theme.lovehk.xyz
-  port: 443
-  password: 4c5cde65-1d74-4657-9813-85fa09d0107f
-  udp: true
-  sni: theme.lovehk.xyz
-  skip-cert-verify: true
-- name: HK - zhuhai.uk
-  type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-- name: HK - zhuhai.uk 02
+- name: US - zhuhai.uk 04
   type: http
-  server: 119.28.24.235
-  port: 3128
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-178.171.49.217
+  password: 9p27ahf20ga4
+  tls: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_72555e2c-zone-isp_proxy1-ip-168.158.229.88
+  password: jxheu7wm7uyi
+  tls: true
+- name: US - zhuhai.uk 06
+  type: http
+  server: 137.175.22.52
+  port: 443
   tls: true
   skip-cert-verify: true
-- name: FR - zhuhai.uk
-  type: vmess
-  server: 2001:bc8:32d7:1a9::2
-  port: 18901
-  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: "/github.com/Alvin9999-newpac/fanqiang"
-- name: CN - zhuhai.uk
-  type: vmess
-  server: 39.108.113.127
-  port: 10086
-  uuid: a625d148-e988-4008-b957-e9051a6371d2
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: "/"
+- name: JP - zhuhai.uk 02
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: bnVsbDpudWxs
+  tls: true
+  skip-cert-verify: true
+- name: KR - zhuhai.uk
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 07
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.204.4.52
+  password: 7nps29zz4w79
+  tls: true
+- name: US - zhuhai.uk 08
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
+  password: mrlo2mp61vrn
+  tls: true
+- name: FR - zhuhai.uk 04
+  type: http
+  server: 87.98.174.157
+  port: 6103
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 87.98.174.157
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-45.133.136.157
+  password: 8ad5eunh3y35
+  tls: true
+- name: SG - zhuhai.uk
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+- name: SG - zhuhai.uk 02
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: ES - zhuhai.uk 01
   type: vless
   server: 145.249.109.248
@@ -262,51 +266,56 @@ proxies:
     short-id: bd8f712209a9c283
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-- name: DE - zhuhai.uk 02
-  type: ss
-  server: 47.254.183.65
+- name: NL - zhuhai.uk 02
+  type: vless
+  server: 55661dt.nl9.hopnode.icu
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 proxy-groups:
 - name: 选择出口
   type: select
   proxies:
   - DIRECT
-  - US - zhuhai.uk
-  - US - zhuhai.uk 02
   - NL - zhuhai.uk
+  - EE - zhuhai.uk
+  - FR - zhuhai.uk
+  - DE - zhuhai.uk
+  - DE - zhuhai.uk 02
+  - DE - zhuhai.uk 03
+  - JP - zhuhai.uk
+  - US - zhuhai.uk
+  - IN - zhuhai.uk
+  - HK - zhuhai.uk
+  - CN - zhuhai.uk
+  - FR - zhuhai.uk 02
+  - CA - zhuhai.uk
+  - FR - zhuhai.uk 03
+  - US - zhuhai.uk 02
   - US - zhuhai.uk 03
   - US - zhuhai.uk 04
   - US - zhuhai.uk 05
   - US - zhuhai.uk 06
-  - JP - zhuhai.uk
-  - US - zhuhai.uk 07
-  - PH - zhuhai.uk
-  - NL - zhuhai.uk 02
-  - DE - zhuhai.uk
-  - SG - zhuhai.uk
-  - US - zhuhai.uk 08
+  - JP - zhuhai.uk 02
   - KR - zhuhai.uk
+  - US - zhuhai.uk 07
+  - US - zhuhai.uk 08
+  - FR - zhuhai.uk 04
   - US - zhuhai.uk 09
-  - US - zhuhai.uk 10
-  - US - zhuhai.uk 11
-  - US - zhuhai.uk 12
-  - US - zhuhai.uk 13
-  - US - zhuhai.uk 14
-  - US - zhuhai.uk 15
-  - BR - zhuhai.uk
-  - TW - zhuhai.uk
-  - HK - zhuhai.uk
-  - HK - zhuhai.uk 02
-  - FR - zhuhai.uk
-  - CN - zhuhai.uk
+  - SG - zhuhai.uk
+  - SG - zhuhai.uk 02
   - ES - zhuhai.uk 01
   - PL - zhuhai.uk 01
   - ES - zhuhai.uk 02
   - US - zhuhai.uk 01
-  - DE - zhuhai.uk 02
+  - NL - zhuhai.uk 02
 rules:
 - GEOSITE,CN,DIRECT
 - GEOIP,CN,DIRECT
