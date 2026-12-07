@@ -1,84 +1,115 @@
 proxies:
-- name: US - zhuhai.uk 04
-  type: vless
-  server: 172.96.192.167
-  port: 8443
-  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
-    short-id: c9de415d4fbfe49f
-- name: ES - zhuhai.uk 01
-  type: vless
-  server: 145.249.109.248
+- name: DE - zhuhai.uk 03
+  type: ss
+  server: 54.75.77.67
   port: 443
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mcsp.67resserv67.info
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: 29455a3a790acbd0
-- name: PL - zhuhai.uk 01
-  type: vless
-  server: 48.102.216.95
-  port: 8444
-  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.samsung.com
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
-    short-id: b4c823
-- name: ES - zhuhai.uk 02
-  type: vless
-  server: mcsp.67resserv67.info
-  port: 443
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mcsp.67resserv67.info
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: 29455a3a790acbd0
-- name: US - zhuhai.uk 01
-  type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  tls: true
-  servername: '0592efg.us8.h1clayd.click'
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
 - name: DE - zhuhai.uk 02
   type: ss
-  server: 47.254.183.65
+  server: 47.254.148.169
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
+- name: DE - zhuhai.uk 01
+  type: ss
+  server: 107.151.141.97
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: DE - zhuhai.uk 04
+  type: ss
+  server: 89.127.3.124
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: FR - zhuhai.uk 03
+  type: vless
+  server: 9.247.23.153
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: FR - zhuhai.uk 02
+  type: vless
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: NL - zhuhai.uk 01
+  type: vless
+  server: 185.134.203.106
+  port: 443
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: FR - zhuhai.uk 04
+  type: vless
+  server: 104.224.47.81
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: FR - zhuhai.uk 01
+  type: vless
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: ES - zhuhai.uk 01
+  type: vless
+  server: 164.5.225.105
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 03e488t.es10.nodegate.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
+    short-id: bd35558b17a4930b
 - name: NL - zhuhai.uk 02
   type: vless
-  server: 55661dt.nl9.hopnode.icu
+  server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
@@ -93,10 +124,14 @@ proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - US - zhuhai.uk 04
-  - ES - zhuhai.uk 01
-  - PL - zhuhai.uk 01
-  - ES - zhuhai.uk 02
-  - US - zhuhai.uk 01
+  - DE - zhuhai.uk 03
   - DE - zhuhai.uk 02
+  - DE - zhuhai.uk 01
+  - DE - zhuhai.uk 04
+  - FR - zhuhai.uk 03
+  - FR - zhuhai.uk 02
+  - NL - zhuhai.uk 01
+  - FR - zhuhai.uk 04
+  - FR - zhuhai.uk 01
+  - ES - zhuhai.uk 01
   - NL - zhuhai.uk 02
