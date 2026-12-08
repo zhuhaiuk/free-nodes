@@ -1,17 +1,10 @@
 proxies:
-- name: DE - zhuhai.uk 03
-  type: ss
-  server: 54.75.77.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
 - name: DE - zhuhai.uk 02
   type: ss
-  server: 47.254.148.169
+  server: 15.188.78.80
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
   udp: true
 - name: DE - zhuhai.uk 01
   type: ss
@@ -20,118 +13,44 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: DE - zhuhai.uk 04
-  type: ss
-  server: 89.127.3.124
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  udp: true
-- name: FR - zhuhai.uk 03
+- name: NL - zhuhai.uk 04
   type: vless
-  server: 9.247.23.153
+  server: 178.254.168.56
   port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
+  servername: brointelengence.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: FR - zhuhai.uk 02
-  type: vless
-  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+- name: JP - zhuhai.uk 01
+  type: trojan
+  server: starlink-jp8.1card.cc
   port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  password: 2tGvJsF7BayQpvr071fYtIYo
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: NL - zhuhai.uk 01
-  type: vless
-  server: 185.134.203.106
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- name: FI - zhuhai.uk 01
+  type: trojan
+  server: 5.222.50.86
   port: 443
-  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 1.3.3.7
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-- name: FR - zhuhai.uk 04
-  type: vless
-  server: 104.224.47.81
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: FR - zhuhai.uk 01
-  type: vless
-  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
-  port: 443
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crops-video.download
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: ES - zhuhai.uk 01
-  type: vless
-  server: 164.5.225.105
-  port: 443
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 03e488t.es10.nodegate.club
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
-    short-id: bd35558b17a4930b
-- name: NL - zhuhai.uk 02
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
+  sni: 5.222.50.86
+  network: ws
+  ws-opts:
+    path: "/connect/c793b4d749868ce5ebc23da06570f20e"
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - DE - zhuhai.uk 03
   - DE - zhuhai.uk 02
   - DE - zhuhai.uk 01
-  - DE - zhuhai.uk 04
-  - FR - zhuhai.uk 03
-  - FR - zhuhai.uk 02
-  - NL - zhuhai.uk 01
-  - FR - zhuhai.uk 04
-  - FR - zhuhai.uk 01
-  - ES - zhuhai.uk 01
-  - NL - zhuhai.uk 02
+  - NL - zhuhai.uk 04
+  - JP - zhuhai.uk 01
+  - FI - zhuhai.uk 01
