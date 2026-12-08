@@ -4,184 +4,166 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: HU - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7161
-  username: 06H2UUD4AGSAPBN811HCA4423POC8ATNORBG9QE3H2PHVP2N3G868FNVL4
-  password: x
-  tls: true
 - name: US - zhuhai.uk
   type: http
   server: brd.superproxy.io
   port: 44445
-  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-158.46.196.236
-  password: z7mlwwwy0c7u
+  username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
+  password: lloe5qsu194c
+  tls: true
+- name: US - zhuhai.uk 02
+  type: http
+  server: fan.365747.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: JP - zhuhai.uk
+  type: vless
+  server: 139.162.91.247
+  port: 443
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: "/ws"
+    headers:
+      Host: itunes.apple.com
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+- name: HU - zhuhai.uk
+  type: http
+  server: by-us-fmt-5-edge-0.bringyour.com
+  port: 7173
+  username: 06H2RVP2I38GGT4444SIORJQQ9719N2IMDPK5MC1LK1L83DBCTKD5JFP5O
+  password: x
+  tls: true
+- name: IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: IL - zhuhai.uk 02
+  type: vless
+  server: 196.242.10.64
+  port: 443
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+- name: SG - zhuhai.uk
+  type: http
+  server: by-us-fmt-5-edge-7.bringyour.com
+  port: 7167
+  username: 06H2VJ5R9054RIN1GB81QNMUJBQGLHNVM8TN7VJJQJ72H8EAEAF2536634
+  password: x
+  tls: true
+- name: US - zhuhai.uk 03
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-158.46.214.234
+  password: 7nps29zz4w79
+  tls: true
+- name: EE - zhuhai.uk
+  type: http
+  server: crisp.bringyour.com
+  port: 7161
+  username: 06H2MA7MSEJF15OH2NS0S9OJCFD29EOUGCP0IG1E5FNIHFRLIE3OM04O9S
+  password: x
   tls: true
 - name: NL - zhuhai.uk
   type: http
-  server: 5.255.125.188
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02
-  type: vless
-  server: 199.102.217.41
-  port: 443
-  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  tls: true
-  servername: www.microsoft.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: US - zhuhai.uk 03
-  type: http
-  server: 38.28.185.247
-  port: 443
-  tls: true
-  sni: 38.28.185.247
-  skip-cert-verify: true
-- name: US - zhuhai.uk 04
-  type: vless
-  server: 172.67.251.210
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  tls: true
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: "/"
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-- name: GB - zhuhai.uk
-  type: vless
-  server: 194.147.173.117
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  servername: uk1.connectsuite.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: "/cdn-cgi/ws"
-    headers:
-      Host: uk1.connectsuite.org
-- name: US - zhuhai.uk 05
-  type: http
-  server: 149.88.21.129
-  port: 443
-  tls: true
-  sni: 149.88.21.129
-  skip-cert-verify: true
-- name: US - zhuhai.uk 06
-  type: http
-  server: 38.28.185.197
-  port: 443
-  tls: true
-  sni: 38.28.185.197
-  skip-cert-verify: true
-- name: SG - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-4.bringyour.com
-  port: 7167
-  username: 06H4KQFP84LGK9A97U7IJ5PF2IKSP1GU5NK2IAA93MLLHM4RUKHNDK41BS
-  password: x
-  tls: true
-  skip-cert-verify: true
-- name: US - zhuhai.uk 07
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-91.108.222.149
-  password: wxm83mqupmpl
-  tls: true
-- name: US - zhuhai.uk 08
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-168.158.111.146
-  password: 7nps29zz4w79
-  tls: true
-- name: US - zhuhai.uk 09
-  type: http
-  server: 138.199.35.202
+  server: 84.17.47.124
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: PH - zhuhai.uk
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
-  password: 8ajed28p064z
-  tls: true
-  sni: brd.superproxy.io
-- name: US - zhuhai.uk 10
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.209.214
-  password: bpgraj9z921o
-  tls: true
-  sni: brd.superproxy.io
-- name: SE - zhuhai.uk
-  type: http
-  server: 146.70.242.130
+- name: JP - zhuhai.uk 02
+  type: vless
+  server: 45.76.100.165
   port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   tls: true
-  sni: 146.70.242.130
-  skip-cert-verify: true
-- name: US - zhuhai.uk 11
-  type: http
-  server: 137.175.77.35
-  port: 443
-  tls: true
-  sni: 137.175.77.35
-  skip-cert-verify: true
-- name: US - zhuhai.uk 12
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-72.56.164.160
-  password: wxm83mqupmpl
-  tls: true
-- name: SE - zhuhai.uk 02
-  type: http
-  server: 146.70.242.130
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: IT - zhuhai.uk
-  type: vmess
-  server: 204.12.225.226
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: avgobeat.org
+  servername: itunes.apple.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: "/linkvws"
+    path: "/ws"
     headers:
-      Host: avgobeat.org
-- name: RU - zhuhai.uk
+      Host: itunes.apple.com
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+- name: IN - zhuhai.uk
   type: http
-  server: 46.29.166.134
-  port: 1446
+  server: by-us-fmt-5-edge-4.bringyour.com
+  port: 7155
+  username: 06H2RAI5U7IVRRQ8L64KHOPLSL8M2JJJHDILM5L1D42FV1CC0N18S9ROO0
+  password: x
+  tls: true
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 51.158.243.91
+  port: 443
   username: 'null'
   password: 'null'
   tls: true
-  sni: 46.29.166.134
+  sni: 51.158.243.91
   skip-cert-verify: true
-- name: US - zhuhai.uk 13
+- name: JP - zhuhai.uk 03
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: TH - zhuhai.uk
+  type: socks5
+  server: 192.204.15.135
+  port: 42000
+  username: X3s3JteD
+  password: mpbK00Pl
+- name: US - zhuhai.uk 04
+  type: anytls
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  udp: true
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-178.171.0.235
+  password: fbx73bt1e7mv
+  tls: true
+- name: US - zhuhai.uk 06
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-31.204.7.208
+  password: bpgraj9z921o
+  tls: true
+- name: DE - zhuhai.uk
+  type: http
+  server: 158.173.154.2
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 07
   type: vless
   server: 153.56.230.6
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   servername: '0592efg.us8.h1clayd.click'
-  skip-cert-verify: true
   client-fingerprint: edge
   network: grpc
   grpc-opts:
@@ -189,49 +171,53 @@ proxies:
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
-- name: TW - zhuhai.uk
-  type: anytls
-  server: rtifgjdr.df6h451rh.xin
+- name: LT - zhuhai.uk
+  type: http
+  server: 89.124.11.9
   port: 443
-  password: 2902c46c8493
-  udp: true
+  tls: true
   skip-cert-verify: true
+- name: US - zhuhai.uk 08
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-158.46.198.81
+  password: mrlo2mp61vrn
+  tls: true
+- name: KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  username: T2clM0QlM0Q6
+  password: T2clM0QlM0Q6
+- name: JP - zhuhai.uk 04
+  type: vless
+  server: 139.162.91.209
+  port: 443
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: "/ws"
+    headers:
+      Host: itunes.apple.com
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
 - name: HK - zhuhai.uk
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: HK - zhuhai.uk 02
   type: http
   server: 119.28.24.235
   port: 3128
   tls: true
   skip-cert-verify: true
-- name: HK - zhuhai.uk 02
-  type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-- name: JP - zhuhai.uk
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- name: JP - zhuhai.uk 02
-  type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
-- name: KR - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7167
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-  password: x
-  tls: true
-- name: KR - zhuhai.uk 02
-  type: http
-  server: by-us-fmt-5-edge-3.bringyour.com
-  port: 7143
-  username: 06H2VK0RNMI6OMLHEL3QMBE1I4GNE9EGS4PAM2FK4SVVOLDHT29F1O3A48
-  password: x
-  tls: true
 - name: DE - zhuhai.uk 02
   type: ss
   server: 15.188.78.80
@@ -283,35 +269,32 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - HU - zhuhai.uk
   - US - zhuhai.uk
-  - NL - zhuhai.uk
   - US - zhuhai.uk 02
+  - JP - zhuhai.uk
+  - HU - zhuhai.uk
+  - IL - zhuhai.uk
+  - IL - zhuhai.uk 02
+  - SG - zhuhai.uk
   - US - zhuhai.uk 03
+  - EE - zhuhai.uk
+  - NL - zhuhai.uk
+  - JP - zhuhai.uk 02
+  - IN - zhuhai.uk
+  - NL - zhuhai.uk 02
+  - JP - zhuhai.uk 03
+  - TH - zhuhai.uk
   - US - zhuhai.uk 04
-  - GB - zhuhai.uk
   - US - zhuhai.uk 05
   - US - zhuhai.uk 06
-  - SG - zhuhai.uk
+  - DE - zhuhai.uk
   - US - zhuhai.uk 07
+  - LT - zhuhai.uk
   - US - zhuhai.uk 08
-  - US - zhuhai.uk 09
-  - PH - zhuhai.uk
-  - US - zhuhai.uk 10
-  - SE - zhuhai.uk
-  - US - zhuhai.uk 11
-  - US - zhuhai.uk 12
-  - SE - zhuhai.uk 02
-  - IT - zhuhai.uk
-  - RU - zhuhai.uk
-  - US - zhuhai.uk 13
-  - TW - zhuhai.uk
+  - KR - zhuhai.uk
+  - JP - zhuhai.uk 04
   - HK - zhuhai.uk
   - HK - zhuhai.uk 02
-  - JP - zhuhai.uk
-  - JP - zhuhai.uk 02
-  - KR - zhuhai.uk
-  - KR - zhuhai.uk 02
   - DE - zhuhai.uk 02
   - DE - zhuhai.uk 01
   - NL - zhuhai.uk 04
