@@ -1,56 +1,34 @@
 proxies:
-- name: DE - zhuhai.uk 02
-  type: ss
-  server: 15.188.78.80
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-  udp: true
-- name: DE - zhuhai.uk 01
-  type: ss
-  server: 107.151.141.97
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  udp: true
-- name: NL - zhuhai.uk 04
+- name: SE - zhuhai.uk 01
   type: vless
-  server: 178.254.168.56
+  server: 212.2.36.103
   port: 443
-  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: brointelengence.com
-  client-fingerprint: chrome
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-- name: JP - zhuhai.uk 01
-  type: trojan
-  server: starlink-jp8.1card.cc
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+- name: CH - zhuhai.uk 01
+  type: vless
+  server: 153.56.229.45
   port: 443
-  password: 2tGvJsF7BayQpvr071fYtIYo
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: FI - zhuhai.uk 01
-  type: trojan
-  server: 5.222.50.86
-  port: 443
-  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
-  udp: true
-  sni: 5.222.50.86
-  network: ws
-  ws-opts:
-    path: "/connect/c793b4d749868ce5ebc23da06570f20e"
+  network: tcp
+  tls: true
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - DE - zhuhai.uk 02
-  - DE - zhuhai.uk 01
-  - NL - zhuhai.uk 04
-  - JP - zhuhai.uk 01
-  - FI - zhuhai.uk 01
+  - SE - zhuhai.uk 01
+  - CH - zhuhai.uk 01
