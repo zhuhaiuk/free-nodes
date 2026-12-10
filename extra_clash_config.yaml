@@ -1,34 +1,51 @@
 proxies:
-- name: SE - zhuhai.uk 01
+- name: IT - zhuhai.uk 01
   type: vless
-  server: 212.2.36.103
+  server: 172.213.240.54
   port: 443
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: 385773c5-dcda-436f-a271-7226ec6da178
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
+  servername: dl.google.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-- name: CH - zhuhai.uk 01
+    public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE
+    short-id: 8d068b86dc62227f
+- name: SG - zhuhai.uk 01
   type: vless
-  server: 153.56.229.45
+  server: 163.128.99.186
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: '08e8f802-15b1-4874-8ed5-724a869a359e'
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: db66aft.ch1.h1clayd.click
+  servername: www.apple.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+- name: FI - zhuhai.uk 01
+  type: vless
+  server: 185.223.57.105
+  port: 443
+  uuid: 92be0508-c375-42d1-a2ed-717ac362fd73
+  udp: true
+  network: grpc
+  tls: true
+  servername: b7fc52g.fi16.safetunn.shop
   client-fingerprint: firefox
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-    short-id: 8e80a263986b5eac
+    public-key: gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo
+    short-id: 7876171ef1d2a639
+  grpc-opts:
+    grpc-service-name: a27238d690f1
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - SE - zhuhai.uk 01
-  - CH - zhuhai.uk 01
+  - IT - zhuhai.uk 01
+  - SG - zhuhai.uk 01
+  - FI - zhuhai.uk 01
