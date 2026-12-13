@@ -1,4 +1,46 @@
 proxies:
+- name: JP - zhuhai.uk 02
+  type: vless
+  server: 168.110.21.56
+  port: 18456
+  uuid: bab027ae-9390-43f5-99c7-155de17c2fb0
+  udp: true
+  network: tcp
+- name: JP - zhuhai.uk 04
+  type: vless
+  server: 168.110.21.56
+  port: 18460
+  uuid: 566fa580-6f15-4250-9035-59e3b3e3574b
+  udp: true
+  network: tcp
+- name: JP - zhuhai.uk 01
+  type: vless
+  server: 168.110.21.56
+  port: 18457
+  uuid: 6b486cc9-9f5a-43cf-a707-798a25845e19
+  udp: true
+  network: tcp
+- name: JP - zhuhai.uk 03
+  type: vless
+  server: 168.110.21.56
+  port: 18458
+  uuid: df147a2e-1ec9-4020-9a17-1b3808c1888b
+  udp: true
+  network: tcp
+- name: JP - zhuhai.uk 06
+  type: vless
+  server: 168.110.21.56
+  port: 18455
+  uuid: 8119e796-411b-41f8-9589-9800d71d76bb
+  udp: true
+  network: tcp
+- name: JP - zhuhai.uk 05
+  type: vless
+  server: 168.110.21.56
+  port: 18459
+  uuid: 80722998-35e6-4f2f-9ccb-849f93af42d2
+  udp: true
+  network: tcp
 - name: US - zhuhai.uk 03
   type: vless
   server: 153.56.230.6
@@ -23,27 +65,12 @@ proxies:
   network: grpc
   tls: true
   servername: '0592efg.us8.h1clayd.click'
-  client-fingerprint: chrome
+  client-fingerprint: edge
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-- name: DE - zhuhai.uk 01
-  type: vless
-  server: 89.150.40.253
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
 - name: LT - zhuhai.uk 01
   type: vless
   server: 45.15.179.54
@@ -53,7 +80,7 @@ proxies:
   network: tcp
   tls: true
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
@@ -61,7 +88,12 @@ proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
+  - JP - zhuhai.uk 02
+  - JP - zhuhai.uk 04
+  - JP - zhuhai.uk 01
+  - JP - zhuhai.uk 03
+  - JP - zhuhai.uk 06
+  - JP - zhuhai.uk 05
   - US - zhuhai.uk 03
   - US - zhuhai.uk 04
-  - DE - zhuhai.uk 01
   - LT - zhuhai.uk 01
