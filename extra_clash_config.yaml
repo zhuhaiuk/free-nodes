@@ -1,50 +1,14 @@
 proxies:
-- name: TR - zhuhai.uk 01
-  type: vless
-  server: 79.182.72.146
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- name: HK - zhuhai.uk 01
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27120
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-- name: TR - zhuhai.uk 03
-  type: vless
-  server: 79.182.72.146
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-- name: TR - zhuhai.uk 02
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - TR - zhuhai.uk 01
-  - TR - zhuhai.uk 03
-  - TR - zhuhai.uk 02
+  - HK - zhuhai.uk 01
