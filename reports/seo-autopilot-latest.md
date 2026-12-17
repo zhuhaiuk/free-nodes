@@ -1,6 +1,6 @@
 # SEO Autopilot Report
 
-生成时间：2026-12-16T14:12:46.920Z
+生成时间：2026-12-17T09:39:29.066Z
 
 目标站点：https://nodes.zhuhai.uk  
 目标仓库：https://github.com/zhuhaiuk/free-nodes
@@ -10,10 +10,10 @@
 | 关键词 | 当前排名 | 匹配页面 | 自动优化方向 |
 | --- | --- | --- | --- |
 | 免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 免费代理节点 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费代理节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 免费节点订阅 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 每小时更新免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| Clash 节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 每小时更新免费节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| Clash 节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | Mihomo 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | V2Ray 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | Trojan 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
@@ -32,13 +32,13 @@
 
 | 域名 | 出现次数 |
 | --- | --- |
-| github.com | 29 |
-| youtube.com | 19 |
+| github.com | 27 |
+| youtube.com | 14 |
 | end-gfw.com | 6 |
-| freenodes.github.io | 6 |
 | mibei77.com | 6 |
+| freeclashnode.com | 5 |
+| freenodes.github.io | 5 |
 | b.freev2.net | 4 |
-| freeclashnode.com | 4 |
 | wiki.metacubex.one | 4 |
 | yoyapai.com | 3 |
 | ccbaohe.com | 2 |
@@ -49,18 +49,18 @@
 
 | 词/主题 | 出现次数 |
 | --- | --- |
-| v2ray | 113 |
-| clash | 96 |
-| 机场 | 71 |
+| v2ray | 107 |
+| clash | 94 |
+| 机场 | 61 |
 | 免费节点 | 59 |
-| trojan | 44 |
-| 小火箭 | 44 |
-| shadowsocks | 25 |
+| 小火箭 | 45 |
+| trojan | 40 |
+| 节点订阅 | 24 |
 | 每日更新 | 24 |
-| 节点订阅 | 22 |
-| 免费订阅 | 20 |
-| shadowrocket | 18 |
-| mihomo | 11 |
+| shadowsocks | 22 |
+| shadowrocket | 19 |
+| 免费订阅 | 18 |
+| mihomo | 12 |
 
 ## 自动策略
 
