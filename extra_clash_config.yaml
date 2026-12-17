@@ -1,51 +1,20 @@
 proxies:
-- name: NL - zhuhai.uk 07
+- name: CH - zhuhai.uk 01
   type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  server: 82.153.233.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: NL - zhuhai.uk 04
-  type: vless
-  server: 199.19.77.87
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: grpc
-  tls: true
-  servername: a5f590g.nl26.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: NL - zhuhai.uk 05
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  network: grpc
-  tls: true
-  servername: a5f590g.nl9.hopnode.icu
+  servername: cloudflare.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - NL - zhuhai.uk 07
-  - NL - zhuhai.uk 04
-  - NL - zhuhai.uk 05
+  - CH - zhuhai.uk 01
