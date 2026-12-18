@@ -1,6 +1,6 @@
 # SEO Autopilot Report
 
-生成时间：2026-12-17T09:39:29.066Z
+生成时间：2026-12-18T09:27:13.979Z
 
 目标站点：https://nodes.zhuhai.uk  
 目标仓库：https://github.com/zhuhaiuk/free-nodes
@@ -10,10 +10,10 @@
 | 关键词 | 当前排名 | 匹配页面 | 自动优化方向 |
 | --- | --- | --- | --- |
 | 免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 免费代理节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 免费节点订阅 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费代理节点 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费节点订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 每小时更新免费节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| Clash 节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| Clash 节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | Mihomo 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | V2Ray 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | Trojan 节点 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
@@ -21,7 +21,7 @@
 | Shadowrocket 共享账号 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | 小火箭账号 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | 机场推荐 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
-| 免费订阅 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 代理订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | free nodes | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | free proxy nodes | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
@@ -32,35 +32,35 @@
 
 | 域名 | 出现次数 |
 | --- | --- |
-| github.com | 27 |
-| youtube.com | 14 |
+| github.com | 26 |
+| youtube.com | 17 |
 | end-gfw.com | 6 |
 | mibei77.com | 6 |
-| freeclashnode.com | 5 |
 | freenodes.github.io | 5 |
 | b.freev2.net | 4 |
-| wiki.metacubex.one | 4 |
-| yoyapai.com | 3 |
+| freeclashnode.com | 3 |
+| v2cross.com | 3 |
+| wiki.metacubex.one | 3 |
+| abshare.github.io | 2 |
 | ccbaohe.com | 2 |
 | fxapp.xyz | 2 |
-| getafreenode.com | 2 |
 
 ## SERP 高频信号
 
 | 词/主题 | 出现次数 |
 | --- | --- |
-| v2ray | 107 |
-| clash | 94 |
-| 机场 | 61 |
-| 免费节点 | 59 |
-| 小火箭 | 45 |
-| trojan | 40 |
+| v2ray | 110 |
+| clash | 91 |
+| 免费节点 | 73 |
+| 机场 | 54 |
+| 小火箭 | 47 |
+| trojan | 39 |
+| shadowsocks | 25 |
 | 节点订阅 | 24 |
-| 每日更新 | 24 |
-| shadowsocks | 22 |
-| shadowrocket | 19 |
-| 免费订阅 | 18 |
-| mihomo | 12 |
+| shadowrocket | 23 |
+| 每日更新 | 23 |
+| 免费订阅 | 20 |
+| mihomo | 14 |
 
 ## 自动策略
 
