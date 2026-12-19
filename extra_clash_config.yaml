@@ -1,64 +1,110 @@
 proxies:
-- name: PL - zhuhai.uk 01
+- name: DE - zhuhai.uk 01
   type: vless
-  server: 188.132.174.143
+  server: 170.62.194.104
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: c739cet.pl6.hopnode.icu
-  client-fingerprint: firefox
+  servername: anytype.io
+  client-fingerprint: chrome
   reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59
-- name: NL - zhuhai.uk 03
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+- name: CH - zhuhai.uk 01
   type: vless
-  server: 79.182.72.116
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  server: 82.153.233.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-- name: NL - zhuhai.uk 04
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: CH - zhuhai.uk 02
   type: vless
-  server: 79.182.72.116
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
+  server: 82.153.233.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
-  skip-cert-verify: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-- name: DE - zhuhai.uk 01
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: DE - zhuhai.uk 06
   type: vless
-  server: api2.safebridge.ir
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   udp: true
-  network: ws
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: uk.safebridge.ir
-  client-fingerprint: random
-  ws-opts:
-    path: "/"
-    headers:
-      Host: uk.safebridge.ir
+  servername: anytype.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+- name: SE - zhuhai.uk 03
+  type: vless
+  server: 151.247.88.61
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE - zhuhai.uk 01
+  type: vless
+  server: 151.247.88.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US - zhuhai.uk 01
+  type: vless
+  server: 176.126.194.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - PL - zhuhai.uk 01
-  - NL - zhuhai.uk 03
-  - NL - zhuhai.uk 04
   - DE - zhuhai.uk 01
+  - CH - zhuhai.uk 01
+  - CH - zhuhai.uk 02
+  - DE - zhuhai.uk 06
+  - SE - zhuhai.uk 03
+  - SE - zhuhai.uk 01
+  - US - zhuhai.uk 01
