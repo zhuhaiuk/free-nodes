@@ -1,6 +1,6 @@
 # SEO Autopilot Report
 
-生成时间：2026-12-19T09:03:05.210Z
+生成时间：2026-12-20T09:14:44.646Z
 
 目标站点：https://nodes.zhuhai.uk  
 目标仓库：https://github.com/zhuhaiuk/free-nodes
@@ -9,8 +9,8 @@
 
 | 关键词 | 当前排名 | 匹配页面 | 自动优化方向 |
 | --- | --- | --- | --- |
-| 免费节点 | #4 | https://github.com/zhuhaiuk/free-nodes | 已进入前 10：强化差异化表达和外链入口，争取前三。 |
-| 免费代理节点 | #4 | https://github.com/zhuhaiuk/free-nodes | 已进入前 10：强化差异化表达和外链入口，争取前三。 |
+| 免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费代理节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 免费节点订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 每小时更新免费节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | Clash 节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
@@ -33,33 +33,33 @@
 | 域名 | 出现次数 |
 | --- | --- |
 | github.com | 25 |
-| youtube.com | 15 |
+| youtube.com | 16 |
 | end-gfw.com | 6 |
 | mibei77.com | 6 |
-| b.freev2.net | 5 |
 | freenodes.github.io | 5 |
+| b.freev2.net | 4 |
 | freeclashnode.com | 4 |
 | v2cross.com | 3 |
 | wiki.metacubex.one | 3 |
 | ccbaohe.com | 2 |
-| clash-free-node.github.io | 2 |
 | fxapp.xyz | 2 |
+| id.bocchi.vip | 2 |
 
 ## SERP 高频信号
 
 | 词/主题 | 出现次数 |
 | --- | --- |
-| v2ray | 112 |
-| clash | 97 |
-| 免费节点 | 71 |
-| 机场 | 62 |
-| 小火箭 | 49 |
-| trojan | 44 |
-| shadowsocks | 25 |
-| shadowrocket | 22 |
-| 节点订阅 | 21 |
+| v2ray | 107 |
+| clash | 93 |
+| 免费节点 | 63 |
+| 机场 | 63 |
+| 小火箭 | 46 |
+| trojan | 43 |
+| shadowsocks | 20 |
+| shadowrocket | 20 |
 | 免费订阅 | 18 |
-| 每日更新 | 16 |
+| 每日更新 | 15 |
+| 节点订阅 | 14 |
 | mihomo | 12 |
 
 ## 自动策略
