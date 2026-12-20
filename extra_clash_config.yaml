@@ -1,7 +1,7 @@
 proxies:
-- name: US - zhuhai.uk 01
+- name: US - zhuhai.uk 07
   type: vless
-  server: 173.232.182.43
+  server: 176.126.194.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -9,11 +9,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: US - zhuhai.uk 02
+- name: US - zhuhai.uk 04
   type: vless
   server: 173.232.182.115
   port: 52014
@@ -24,11 +24,24 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
-  skip-cert-verify: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: DE - zhuhai.uk 05
+- name: DE - zhuhai.uk 06
+  type: vless
+  server: 82.153.62.161
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: DE - zhuhai.uk 11
   type: vless
   server: 82.153.62.79
   port: 52014
@@ -39,13 +52,12 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: firefox
-  skip-cert-verify: true
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: BE - zhuhai.uk 01
+- name: DE - zhuhai.uk 04
   type: vless
-  server: 188.191.111.37
+  server: 82.153.62.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -59,6 +71,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
 - name: CH - zhuhai.uk 01
   type: vless
+  server: 82.153.233.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: CH - zhuhai.uk 03
+  type: vless
   server: 82.153.233.25
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -71,12 +97,41 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: SE - zhuhai.uk 02
+  type: vless
+  server: 151.247.88.88
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: GB - zhuhai.uk 02
+  type: vless
+  server: 168.113.187.116
+  port: 443
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: files.vpvi.store
+  client-fingerprint: edge
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - US - zhuhai.uk 01
-  - US - zhuhai.uk 02
-  - DE - zhuhai.uk 05
-  - BE - zhuhai.uk 01
+  - US - zhuhai.uk 07
+  - US - zhuhai.uk 04
+  - DE - zhuhai.uk 06
+  - DE - zhuhai.uk 11
+  - DE - zhuhai.uk 04
   - CH - zhuhai.uk 01
+  - CH - zhuhai.uk 03
+  - SE - zhuhai.uk 02
+  - GB - zhuhai.uk 02
