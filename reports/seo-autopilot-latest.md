@@ -1,6 +1,6 @@
 # SEO Autopilot Report
 
-生成时间：2026-12-20T09:14:44.646Z
+生成时间：2026-12-21T10:24:19.181Z
 
 目标站点：https://nodes.zhuhai.uk  
 目标仓库：https://github.com/zhuhaiuk/free-nodes
@@ -10,7 +10,7 @@
 | 关键词 | 当前排名 | 匹配页面 | 自动优化方向 |
 | --- | --- | --- | --- |
 | 免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 免费代理节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费代理节点 | #4 | https://github.com/zhuhaiuk/free-nodes | 已进入前 10：强化差异化表达和外链入口，争取前三。 |
 | 免费节点订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 每小时更新免费节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | Clash 节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
@@ -22,7 +22,7 @@
 | 小火箭账号 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | 机场推荐 | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | 免费订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
-| 代理订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 代理订阅 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | free nodes | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | free proxy nodes | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
 | free Clash nodes | 未进前 20 |  | 未进入前 20：增强对应专题页标题、FAQ、教程内链和 README 锚文本。 |
@@ -32,14 +32,14 @@
 
 | 域名 | 出现次数 |
 | --- | --- |
-| github.com | 25 |
-| youtube.com | 16 |
+| github.com | 27 |
+| youtube.com | 18 |
 | end-gfw.com | 6 |
 | mibei77.com | 6 |
 | freenodes.github.io | 5 |
 | b.freev2.net | 4 |
 | freeclashnode.com | 4 |
-| v2cross.com | 3 |
+| linux.do | 3 |
 | wiki.metacubex.one | 3 |
 | ccbaohe.com | 2 |
 | fxapp.xyz | 2 |
@@ -49,18 +49,18 @@
 
 | 词/主题 | 出现次数 |
 | --- | --- |
-| v2ray | 107 |
-| clash | 93 |
-| 免费节点 | 63 |
-| 机场 | 63 |
+| v2ray | 105 |
+| clash | 94 |
+| 免费节点 | 71 |
+| 机场 | 60 |
 | 小火箭 | 46 |
 | trojan | 43 |
-| shadowsocks | 20 |
-| shadowrocket | 20 |
-| 免费订阅 | 18 |
-| 每日更新 | 15 |
-| 节点订阅 | 14 |
-| mihomo | 12 |
+| shadowsocks | 24 |
+| shadowrocket | 21 |
+| 免费订阅 | 19 |
+| 节点订阅 | 15 |
+| mihomo | 11 |
+| 每日更新 | 11 |
 
 ## 自动策略
 
