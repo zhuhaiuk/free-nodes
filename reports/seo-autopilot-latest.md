@@ -1,6 +1,6 @@
 # SEO Autopilot Report
 
-生成时间：2026-12-26T09:46:29.716Z
+生成时间：2026-12-27T10:06:54.530Z
 
 目标站点：https://nodes.zhuhai.uk  
 目标仓库：https://github.com/zhuhaiuk/free-nodes
@@ -9,7 +9,7 @@
 
 | 关键词 | 当前排名 | 匹配页面 | 自动优化方向 |
 | --- | --- | --- | --- |
-| 免费节点 | #3 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
+| 免费节点 | #4 | https://github.com/zhuhaiuk/free-nodes | 已进入前 10：强化差异化表达和外链入口，争取前三。 |
 | 免费代理节点 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 免费节点订阅 | #2 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
 | 每小时更新免费节点 | #1 | https://github.com/zhuhaiuk/free-nodes | 已进入前三：保持更新频率，避免大幅改动标题和 canonical。 |
@@ -32,8 +32,8 @@
 
 | 域名 | 出现次数 |
 | --- | --- |
-| github.com | 25 |
-| youtube.com | 20 |
+| github.com | 24 |
+| youtube.com | 21 |
 | end-gfw.com | 6 |
 | freenodes.github.io | 6 |
 | mibei77.com | 6 |
@@ -49,18 +49,18 @@
 
 | 词/主题 | 出现次数 |
 | --- | --- |
-| v2ray | 101 |
-| clash | 79 |
-| 免费节点 | 72 |
-| 机场 | 66 |
-| 小火箭 | 49 |
-| trojan | 42 |
-| shadowrocket | 23 |
-| 节点订阅 | 19 |
-| 免费订阅 | 18 |
-| shadowsocks | 17 |
-| mihomo | 13 |
-| 每日更新 | 13 |
+| v2ray | 100 |
+| clash | 83 |
+| 机场 | 67 |
+| 免费节点 | 58 |
+| 小火箭 | 51 |
+| trojan | 44 |
+| 节点订阅 | 24 |
+| 免费订阅 | 21 |
+| shadowrocket | 21 |
+| shadowsocks | 19 |
+| 每日更新 | 17 |
+| mihomo | 15 |
 
 ## 自动策略
 
