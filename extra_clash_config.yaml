@@ -1,33 +1,5 @@
 proxies:
-- name: US - zhuhai.uk 06
-  type: vless
-  server: 151.101.161.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  tls: true
-  servername: barbered-mattocks.video-streams.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: "/ws"
-    headers:
-      Host: barbered-mattocks.video-streams.org
-- name: US - zhuhai.uk 14
-  type: vless
-  server: 140.248.145.242
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  network: ws
-  tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: "/ws"
-    headers:
-      Host: piracy-android.video-streams.org
-- name: US - zhuhai.uk 11
+- name: US - zhuhai.uk 01
   type: vless
   server: imaginary-warren.video-streams.org
   port: 443
@@ -41,21 +13,21 @@ proxies:
     path: "/ws"
     headers:
       Host: imaginary-warren.video-streams.org
-- name: US - zhuhai.uk 17
+- name: US - zhuhai.uk 06
   type: vless
-  server: anecdotal-part.video-streams.org
+  server: barbered-mattocks.video-streams.org
   port: 443
   uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   udp: true
   network: ws
   tls: true
-  servername: anecdotal-part.video-streams.org
+  servername: barbered-mattocks.video-streams.org
   client-fingerprint: chrome
   ws-opts:
     path: "/ws"
     headers:
-      Host: anecdotal-part.video-streams.org
-- name: US - zhuhai.uk 18
+      Host: barbered-mattocks.video-streams.org
+- name: US - zhuhai.uk 02
   type: vless
   server: piracy-android.video-streams.org
   port: 443
@@ -69,27 +41,33 @@ proxies:
     path: "/ws"
     headers:
       Host: piracy-android.video-streams.org
-- name: GB - zhuhai.uk 01
+- name: US - zhuhai.uk 03
   type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  server: anecdotal-part.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
   udp: true
   network: ws
   tls: true
-  servername: rockdash113.argonaft2.online
+  servername: anecdotal-part.video-streams.org
   client-fingerprint: chrome
   ws-opts:
-    path: "/api"
+    path: "/ws"
     headers:
-      Host: rockdash113.argonaft2.online
+      Host: anecdotal-part.video-streams.org
+- name: DE - zhuhai.uk 01
+  type: ss
+  server: 47.254.141.39
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
+  - US - zhuhai.uk 01
   - US - zhuhai.uk 06
-  - US - zhuhai.uk 14
-  - US - zhuhai.uk 11
-  - US - zhuhai.uk 17
-  - US - zhuhai.uk 18
-  - GB - zhuhai.uk 01
+  - US - zhuhai.uk 02
+  - US - zhuhai.uk 03
+  - DE - zhuhai.uk 01
