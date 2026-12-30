@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>免费节点订阅使用指南：导入、更新与测试 - Zhuhai Free Nodes</title>
-  <meta name="description" content="免费节点订阅怎么用？说明 v2rayNG、v2rayN 等客户端导入 Base64，以及 Clash / Mihomo YAML 的更新与连通性测试步骤。">
+  <meta name="description" content="免费节点订阅怎么用？从添加远程订阅到更新和测试，按下载失败、导入后列表为空、节点全部超时三种情况排查 v2rayN、v2rayNG 和 Clash Verge。">
   <meta name="keywords" content="免费节点订阅使用指南, 免费节点怎么用, 免费节点订阅教程, v2rayNG 免费节点订阅, Clash 订阅导入, V2Ray 订阅导入, free nodes">
   <link rel="canonical" href="https://nodes.zhuhai.uk/topics/free-nodes.html">
+  <meta property="og:title" content="免费节点订阅使用指南：导入、更新与测试">
+  <meta property="og:description" content="免费节点订阅怎么用？从添加远程订阅到更新和测试，按下载失败、导入后列表为空、节点全部超时三种情况排查 v2rayN、v2rayNG 和 Clash Verge。">
+  <meta property="og:url" content="https://nodes.zhuhai.uk/topics/free-nodes.html">
+  <meta property="og:type" content="article">
   <style>
     :root { color-scheme: light; --ink: #172033; --muted: #586174; --line: #d9e0ea; --brand: #1268d6; --soft: #f4f7fb; --ok: #137a4b; }
     * { box-sizing: border-box; }
@@ -76,12 +80,23 @@
     @media (max-width: 900px) { .tutorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 720px) { .stats, .lists, .topic-grid, .competitor-grid, .tutorial-grid, .trust-grid, .pricing-grid { grid-template-columns: 1fr; } main { padding-top: 24px; } .premium-visual { grid-template-columns: 1fr; } }
   </style>
+  <style>
+    .subscription { position: relative; display: flex; gap: 8px; align-items: center; background: var(--soft); padding: 8px 12px; border-radius: 6px; margin-bottom: 26px; }
+    .subscription a { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
+    .subscription b { display: inline-block; max-width: 100%; }
+    .subscription button { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: white; cursor: pointer; }
+    .subscription button:hover { border-color: var(--brand); }
+    .subscription img { display: block; margin: auto; }
+    .subscription [role=status]:not(:empty) { position: absolute; right: 0; top: 100%; color: var(--ink); font-size: .9rem; }
+    .step-list li, .faq-item { overflow-wrap: anywhere; }
+  </style>
+  <script defer src="../scripts/subscription-links.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "免费节点订阅使用指南：导入、更新与测试 - Zhuhai Free Nodes",
-  "description": "免费节点订阅怎么用？说明 v2rayNG、v2rayN 等客户端导入 Base64，以及 Clash / Mihomo YAML 的更新与连通性测试步骤。",
+  "description": "免费节点订阅怎么用？从添加远程订阅到更新和测试，按下载失败、导入后列表为空、节点全部超时三种情况排查 v2rayN、v2rayNG 和 Clash Verge。",
   "url": "https://nodes.zhuhai.uk/topics/free-nodes.html",
   "dateModified": "2026-12-30",
   "isPartOf": {
@@ -99,26 +114,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "免费节点订阅多久更新一次？",
+      "name": "订阅下载失败，怎么判断是地址还是客户端的问题？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "订阅文件按自动任务持续更新，页面会保留固定入口，方便客户端长期使用。"
+        "text": "在同一设备上用浏览器打开订阅网址。若浏览器也打不开，先检查网址是否完整、网络能否访问文件。若能看到文本或下载文件，再检查客户端的更新日志及网络设置。"
       }
     },
     {
       "@type": "Question",
-      "name": "Base64 和 Clash / Mihomo YAML 订阅该怎么选？",
+      "name": "更新成功但节点列表为空怎么办？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "v2rayN、v2rayNG、NekoBox、Hiddify 等通常优先使用 Base64 通用订阅；Clash、Mihomo、Clash Verge 和 Mihomo Party 优先使用 YAML。导入后以客户端的实际兼容性为准。"
+        "text": "先清除列表筛选，确认选中的是刚更新的订阅。再核对文件格式：Clash Verge 需要 YAML 配置，v2rayNG 可用 Base64 订阅。若仍为空，查看日志是否提示协议不支持。"
       }
     },
     {
       "@type": "Question",
-      "name": "免费节点适合长期使用吗？",
+      "name": "有节点但全部超时，要重新导入吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "更适合临时测试、备用连接和学习客户端配置，不建议作为重要网络环境的唯一选择。"
+        "text": "先更新原订阅，再换几条线路测试，检查测试地址本身是否可访问。超时可能来自测试地址、当前网络或节点失效，重复添加同一链接不会产生新线路。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "网站更新后，客户端也会自动更新吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "网站的生成任务和客户端的刷新是两件事。请在客户端设置更新间隔或手动刷新，以上次成功更新的时间为准。"
       }
     }
   ]
@@ -149,67 +172,68 @@
   <main>
     <header>
       <h1>免费节点订阅使用指南：导入、更新与测试</h1>
-      <p>免费节点订阅怎么用？说明 v2rayNG、v2rayN 等客户端导入 Base64，以及 Clash / Mihomo YAML 的更新与连通性测试步骤。</p>
+      <p>免费节点订阅怎么用？从添加远程订阅到更新和测试，按下载失败、导入后列表为空、节点全部超时三种情况排查 v2rayN、v2rayNG 和 Clash Verge。</p>
       <div class="actions">
-        <a class="button" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt">Base64 订阅</a>
-        <a class="button secondary" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml">Clash / Mihomo 订阅</a>
+        <a class="button" href="#base64">V2Ray 通用 Base64 订阅</a>
+        <a class="button secondary" href="#clash">Clash / Mihomo YAML 订阅</a>
         <a class="button secondary" href="../">返回首页</a>
       </div>
     </header>
 
-    <section class="stats" aria-label="当前订阅状态">
-      <div class="stat"><strong>20+</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>20+</strong><span>Clash / Mihomo 节点</span></div>
-      <div class="stat"><strong>2026年12月30日</strong><span>最近生成日期</span></div>
-    </section>
 
-    <h2>使用说明</h2>
-    <p>本页承接“免费节点怎么用”的信息型需求；固定订阅入口在首页。公开节点适合验证代理客户端是否配置正确和临时备用，导入后请刷新订阅、测速并检查连通性，再选择延迟较低的线路。</p>
+    <h2 id="base64">V2Ray 通用 Base64 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>nodes.txt</b></code></a>
+      <button hidden type="button" aria-label="复制 V2Ray 通用 Base64 订阅链接" title="复制 V2Ray 通用 Base64 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <h2 id="clash">Clash / Mihomo YAML 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>clash_config.yaml</b></code></a>
+      <button hidden type="button" aria-label="复制 Clash / Mihomo YAML 订阅链接" title="复制 Clash / Mihomo YAML 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <p>统计日期：2026年12月30日（北京时间）。Base64 共 26 条，YAML 共 31 条，不代表实时在线数。</p>
 
-    <p>订阅文件会定时更新。免费节点来自公开资源，适合临时测试、备用连接、订阅格式验证和客户端学习，不建议用于重要账号或敏感数据。</p>
-
-    <h2>搜索意图</h2>
-    <p class="note">学习如何在客户端导入、更新、测速和排查免费节点订阅，而不是寻找新的订阅地址。</p>
-
-    <h2>适合场景</h2>
-<ul>
-      <li>代理客户端新手测试</li>
-      <li>订阅格式验证</li>
-      <li>订阅更新与连通性排查</li>
-      <li>临时备用连接</li>
-    </ul>
-
-    <h2>导入建议</h2>
+    <h2>第一次导入免费节点，怎样确认成功？</h2>
+    <p>先确认客户端能下载订阅文件，再检查能否解析出节点，最后测试连接。下载失败时换节点没有用；列表已有节点时，也不必反复删除和添加订阅。</p>
 <ul class="step-list">
-      <li>复制 Base64 通用订阅地址。</li>
-      <li>在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中新增远程订阅。</li>
-      <li>更新订阅后先测速，优先选择延迟较低且能连通的节点。</li>
+      <li>v2rayN、v2rayNG 复制 nodes.txt，Clash Verge 复制 clash_config.yaml。复制的是网址，不是打开网页后看到的文件内容。</li>
+      <li>在客户端新增远程订阅，粘贴网址并保存。手动更新一次，查看本次更新时间和错误提示。</li>
+      <li>切换到刚添加的订阅或配置，确认列表中出现节点。选中一条线路，先做延迟测试，再用不需要登录的网页验证访问。</li>
     </ul>
+
+
+
+    <h2>常见问题</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <strong>订阅下载失败，怎么判断是地址还是客户端的问题？</strong>
+        <p>在同一设备上用浏览器打开订阅网址。若浏览器也打不开，先检查网址是否完整、网络能否访问文件。若能看到文本或下载文件，再检查客户端的更新日志及网络设置。</p>
+      </div>
+      <div class="faq-item">
+        <strong>更新成功但节点列表为空怎么办？</strong>
+        <p>先清除列表筛选，确认选中的是刚更新的订阅。再核对文件格式：Clash Verge 需要 YAML 配置，v2rayNG 可用 Base64 订阅。若仍为空，查看日志是否提示协议不支持。</p>
+      </div>
+      <div class="faq-item">
+        <strong>有节点但全部超时，要重新导入吗？</strong>
+        <p>先更新原订阅，再换几条线路测试，检查测试地址本身是否可访问。超时可能来自测试地址、当前网络或节点失效，重复添加同一链接不会产生新线路。</p>
+      </div>
+      <div class="faq-item">
+        <strong>网站更新后，客户端也会自动更新吗？</strong>
+        <p>网站的生成任务和客户端的刷新是两件事。请在客户端设置更新间隔或手动刷新，以上次成功更新的时间为准。</p>
+      </div>
+    </div>
 
     <h2>安全提醒</h2>
 <ul>
       <li>免费节点公开可见，不建议登录重要账号或传输敏感数据。</li>
       <li>节点速度和可用性会变化，遇到不可用时先刷新订阅。</li>
     </ul>
-
-    <h2>固定订阅地址</h2>
-    <table>
-      <tbody>
-        <tr><th>Base64 通用订阅</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt</code></td></tr>
-        <tr><th>Clash / Mihomo YAML</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml</code></td></tr>
-      </tbody>
-    </table>
-
-    <h2>相关关键词</h2>
-    <div class="tag-list">
-      <span class="tag">免费节点订阅使用指南</span>
-      <span class="tag">免费节点怎么用</span>
-      <span class="tag">免费节点订阅教程</span>
-      <span class="tag">v2rayNG 免费节点订阅</span>
-      <span class="tag">Clash 订阅导入</span>
-      <span class="tag">V2Ray 订阅导入</span>
-      <span class="tag">free nodes</span>
-    </div>
 
     <h2>相关教程</h2>
     <p>
@@ -221,22 +245,6 @@
 
     <h2>按客户端和格式继续查看</h2>
     <p><a href="free-proxy-nodes.html">免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML</a> · <a href="clash-mihomo-nodes.html">免费 Clash / Mihomo 节点 YAML 订阅链接</a> · <a href="v2ray-nodes.html">免费 V2Ray 节点订阅链接</a> · <a href="shadowrocket-account.html">Shadowrocket 小火箭账号</a></p>
-
-    <h2>常见问题</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <strong>免费节点订阅多久更新一次？</strong>
-        <p>订阅文件按自动任务持续更新，页面会保留固定入口，方便客户端长期使用。</p>
-      </div>
-      <div class="faq-item">
-        <strong>Base64 和 Clash / Mihomo YAML 订阅该怎么选？</strong>
-        <p>v2rayN、v2rayNG、NekoBox、Hiddify 等通常优先使用 Base64 通用订阅；Clash、Mihomo、Clash Verge 和 Mihomo Party 优先使用 YAML。导入后以客户端的实际兼容性为准。</p>
-      </div>
-      <div class="faq-item">
-        <strong>免费节点适合长期使用吗？</strong>
-        <p>更适合临时测试、备用连接和学习客户端配置，不建议作为重要网络环境的唯一选择。</p>
-      </div>
-    </div>
 
     <footer>
       <p><a href="../">返回首页</a> · <a href="https://github.com/zhuhaiuk/free-nodes">GitHub 仓库</a> · <a href="../competitors.html">竞品对比</a></p>

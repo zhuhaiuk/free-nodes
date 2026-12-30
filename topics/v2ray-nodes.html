@@ -7,6 +7,10 @@
   <meta name="description" content="免费 V2Ray 节点订阅链接：提供通用 Base64 固定入口，供 v2rayN、v2rayNG、NekoBox、Hiddify 等客户端导入、更新和测试。">
   <meta name="keywords" content="免费 V2Ray 节点, 免费 V2Ray 订阅链接, V2Ray 节点订阅, V2Ray 订阅链接 免费, free V2Ray nodes, V2RayN, V2rayNG, NekoBox, Hiddify">
   <link rel="canonical" href="https://nodes.zhuhai.uk/topics/v2ray-nodes.html">
+  <meta property="og:title" content="免费 V2Ray 节点订阅链接">
+  <meta property="og:description" content="免费 V2Ray 节点订阅链接：提供通用 Base64 固定入口，供 v2rayN、v2rayNG、NekoBox、Hiddify 等客户端导入、更新和测试。">
+  <meta property="og:url" content="https://nodes.zhuhai.uk/topics/v2ray-nodes.html">
+  <meta property="og:type" content="article">
   <style>
     :root { color-scheme: light; --ink: #172033; --muted: #586174; --line: #d9e0ea; --brand: #1268d6; --soft: #f4f7fb; --ok: #137a4b; }
     * { box-sizing: border-box; }
@@ -76,6 +80,17 @@
     @media (max-width: 900px) { .tutorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 720px) { .stats, .lists, .topic-grid, .competitor-grid, .tutorial-grid, .trust-grid, .pricing-grid { grid-template-columns: 1fr; } main { padding-top: 24px; } .premium-visual { grid-template-columns: 1fr; } }
   </style>
+  <style>
+    .subscription { position: relative; display: flex; gap: 8px; align-items: center; background: var(--soft); padding: 8px 12px; border-radius: 6px; margin-bottom: 26px; }
+    .subscription a { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
+    .subscription b { display: inline-block; max-width: 100%; }
+    .subscription button { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: white; cursor: pointer; }
+    .subscription button:hover { border-color: var(--brand); }
+    .subscription img { display: block; margin: auto; }
+    .subscription [role=status]:not(:empty) { position: absolute; right: 0; top: 100%; color: var(--ink); font-size: .9rem; }
+    .step-list li, .faq-item { overflow-wrap: anywhere; }
+  </style>
+  <script defer src="../scripts/subscription-links.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -107,10 +122,10 @@
     },
     {
       "@type": "Question",
-      "name": "2026 年免费 V2Ray 订阅怎么确认是否更新？",
+      "name": "怎么确认免费 V2Ray 订阅是否更新？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "查看本页的最近生成日期，并在客户端执行更新订阅。公开节点的可用性会变化，更新后仍应测速和检查连通性，不应把页面日期视为可用性保证。"
+        "text": "在客户端手动更新订阅，检查上次成功更新的时间和节点列表。本页的生成日期仅代表网站统计时间，不表示客户端已经刷新。"
       }
     },
     {
@@ -167,25 +182,29 @@
       <h1>免费 V2Ray 节点订阅链接与 Base64 导入</h1>
       <p>免费 V2Ray 节点订阅链接：提供通用 Base64 固定入口，供 v2rayN、v2rayNG、NekoBox、Hiddify 等客户端导入、更新和测试。</p>
       <div class="actions">
-        <a class="button" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt">Base64 订阅</a>
-        <a class="button secondary" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml">Clash / Mihomo 订阅</a>
+        <a class="button" href="#base64">V2Ray 通用 Base64 订阅</a>
         <a class="button secondary" href="../">返回首页</a>
       </div>
     </header>
 
-    <section class="stats" aria-label="当前订阅状态">
-      <div class="stat"><strong>20+</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>20+</strong><span>Clash / Mihomo 节点</span></div>
-      <div class="stat"><strong>2026年12月30日</strong><span>最近生成日期</span></div>
-    </section>
 
-    <h2>使用说明</h2>
+    <h2 id="base64">V2Ray 通用 Base64 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>nodes.txt</b></code></a>
+      <button hidden type="button" aria-label="复制 V2Ray 通用 Base64 订阅链接" title="复制 V2Ray 通用 Base64 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <p>统计日期：2026年12月30日（北京时间）。Base64 共 26 条，不代表实时在线数。</p>
+
+    <h2>如何导入 V2Ray Base64 订阅？</h2>
     <p>免费 V2Ray 节点订阅链接通常以 Base64 格式提供，适合 V2Ray 生态客户端直接添加为远程订阅。复制固定链接、在客户端更新订阅后再测速；不同客户端对协议支持略有差异，遇到不可用节点时可更新订阅或切换到 Clash / Mihomo 配置测试。</p>
-
-    <p>订阅文件会定时更新。免费节点来自公开资源，适合临时测试、备用连接、订阅格式验证和客户端学习，不建议用于重要账号或敏感数据。</p>
-
-    <h2>搜索意图</h2>
-    <p class="note">寻找可复制的免费 V2Ray 订阅链接，并在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中完成导入和测试。</p>
+<ul class="step-list">
+      <li>复制 Base64 通用订阅地址。</li>
+      <li>在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中选择订阅导入。</li>
+      <li>更新订阅后检查协议支持情况，再进行测速和连通性测试。</li>
+    </ul>
 
     <h2>适合场景</h2>
 <ul>
@@ -196,51 +215,6 @@
       <li>通用 Base64 订阅测试</li>
     </ul>
 
-    <h2>导入建议</h2>
-<ul class="step-list">
-      <li>复制 Base64 通用订阅地址。</li>
-      <li>在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中选择订阅导入。</li>
-      <li>更新订阅后检查协议支持情况，再进行测速和连通性测试。</li>
-    </ul>
-
-    <h2>安全提醒</h2>
-<ul>
-      <li>V2Ray 生态客户端对协议支持不同，少量节点无法识别属于正常情况。</li>
-      <li>如果订阅为空或导入失败，可以等待下一轮更新后再试。</li>
-    </ul>
-
-    <h2>固定订阅地址</h2>
-    <table>
-      <tbody>
-        <tr><th>Base64 通用订阅</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt</code></td></tr>
-        <tr><th>Clash / Mihomo YAML</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml</code></td></tr>
-      </tbody>
-    </table>
-
-    <h2>相关关键词</h2>
-    <div class="tag-list">
-      <span class="tag">免费 V2Ray 节点</span>
-      <span class="tag">免费 V2Ray 订阅链接</span>
-      <span class="tag">V2Ray 节点订阅</span>
-      <span class="tag">V2Ray 订阅链接 免费</span>
-      <span class="tag">free V2Ray nodes</span>
-      <span class="tag">V2RayN</span>
-      <span class="tag">V2rayNG</span>
-      <span class="tag">NekoBox</span>
-      <span class="tag">Hiddify</span>
-    </div>
-
-    <h2>相关教程</h2>
-    <p>
-      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/windows/clash-verge.md">Clash Verge 使用教程</a> ·
-      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/windows/v2rayn.md">V2RayN 使用教程</a> ·
-      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/android/v2rayng.md">V2rayNG 使用教程</a> ·
-      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/ios/shadowrocket.md">Shadowrocket 小火箭使用教程</a>
-    </p>
-
-    <h2>按客户端和格式继续查看</h2>
-    <p><a href="free-nodes.html">免费节点订阅使用指南：导入、更新与测试</a> · <a href="free-proxy-nodes.html">免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML</a> · <a href="clash-mihomo-nodes.html">免费 Clash / Mihomo 节点 YAML 订阅链接</a> · <a href="shadowrocket-account.html">Shadowrocket 小火箭账号</a></p>
-
     <h2>常见问题</h2>
     <div class="faq-list">
       <div class="faq-item">
@@ -248,8 +222,8 @@
         <p>复制本页的 Base64 通用订阅地址，在客户端新增远程订阅并更新；导入完成后先测速和检查连通性。</p>
       </div>
       <div class="faq-item">
-        <strong>2026 年免费 V2Ray 订阅怎么确认是否更新？</strong>
-        <p>查看本页的最近生成日期，并在客户端执行更新订阅。公开节点的可用性会变化，更新后仍应测速和检查连通性，不应把页面日期视为可用性保证。</p>
+        <strong>怎么确认免费 V2Ray 订阅是否更新？</strong>
+        <p>在客户端手动更新订阅，检查上次成功更新的时间和节点列表。本页的生成日期仅代表网站统计时间，不表示客户端已经刷新。</p>
       </div>
       <div class="faq-item">
         <strong>V2RayN 和 v2rayNG 应该用哪个订阅？</strong>
@@ -264,6 +238,23 @@
         <p>免费节点可能已经失效，或当前网络到该节点线路质量较差，建议刷新订阅并重新测速。</p>
       </div>
     </div>
+
+    <h2>安全提醒</h2>
+<ul>
+      <li>V2Ray 生态客户端对协议支持不同，少量节点无法识别属于正常情况。</li>
+      <li>如果订阅为空或导入失败，可以等待下一轮更新后再试。</li>
+    </ul>
+
+    <h2>相关教程</h2>
+    <p>
+      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/windows/clash-verge.md">Clash Verge 使用教程</a> ·
+      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/windows/v2rayn.md">V2RayN 使用教程</a> ·
+      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/android/v2rayng.md">V2rayNG 使用教程</a> ·
+      <a href="https://github.com/zhuhaiuk/proxy-client-tutorials/blob/main/docs/ios/shadowrocket.md">Shadowrocket 小火箭使用教程</a>
+    </p>
+
+    <h2>按客户端和格式继续查看</h2>
+    <p><a href="free-nodes.html">免费节点订阅使用指南：导入、更新与测试</a> · <a href="free-proxy-nodes.html">免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML</a> · <a href="clash-mihomo-nodes.html">免费 Clash / Mihomo 节点 YAML 订阅链接</a> · <a href="shadowrocket-account.html">Shadowrocket 小火箭账号</a></p>
 
     <footer>
       <p><a href="../">返回首页</a> · <a href="https://github.com/zhuhaiuk/free-nodes">GitHub 仓库</a> · <a href="../competitors.html">竞品对比</a></p>

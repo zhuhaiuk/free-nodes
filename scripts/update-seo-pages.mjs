@@ -61,25 +61,25 @@ const TOPIC_PAGES = [
     title: "免费节点订阅使用指南：导入、更新与测试",
     h1: "免费节点订阅使用指南：导入、更新与测试",
     description:
-      "免费节点订阅怎么用？说明 v2rayNG、v2rayN 等客户端导入 Base64，以及 Clash / Mihomo YAML 的更新与连通性测试步骤。",
+      "免费节点订阅怎么用？从添加远程订阅到更新和测试，按下载失败、导入后列表为空、节点全部超时三种情况排查 v2rayN、v2rayNG 和 Clash Verge。",
     keywords: ["免费节点订阅使用指南", "免费节点怎么用", "免费节点订阅教程", "v2rayNG 免费节点订阅", "Clash 订阅导入", "V2Ray 订阅导入", "free nodes"],
     body:
-      "本页承接“免费节点怎么用”的信息型需求；固定订阅入口在首页。公开节点适合验证代理客户端是否配置正确和临时备用，导入后请刷新订阅、测速并检查连通性，再选择延迟较低的线路。",
-    intent: "学习如何在客户端导入、更新、测速和排查免费节点订阅，而不是寻找新的订阅地址。",
-    bestFor: ["代理客户端新手测试", "订阅格式验证", "订阅更新与连通性排查", "临时备用连接"],
+      "先确认客户端能下载订阅文件，再检查能否解析出节点，最后测试连接。下载失败时换节点没有用；列表已有节点时，也不必反复删除和添加订阅。",
+    stepsTitle: "第一次导入免费节点，怎样确认成功？",
     importSteps: [
-      "复制 Base64 通用订阅地址。",
-      "在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中新增远程订阅。",
-      "更新订阅后先测速，优先选择延迟较低且能连通的节点。",
+      "v2rayN、v2rayNG 复制 nodes.txt，Clash Verge 复制 clash_config.yaml。复制的是网址，不是打开网页后看到的文件内容。",
+      "在客户端新增远程订阅，粘贴网址并保存。手动更新一次，查看本次更新时间和错误提示。",
+      "切换到刚添加的订阅或配置，确认列表中出现节点。选中一条线路，先做延迟测试，再用不需要登录的网页验证访问。",
     ],
     safetyTips: [
       "免费节点公开可见，不建议登录重要账号或传输敏感数据。",
       "节点速度和可用性会变化，遇到不可用时先刷新订阅。",
     ],
     faq: [
-      ["免费节点订阅多久更新一次？", "订阅文件按自动任务持续更新，页面会保留固定入口，方便客户端长期使用。"],
-      ["Base64 和 Clash / Mihomo YAML 订阅该怎么选？", "v2rayN、v2rayNG、NekoBox、Hiddify 等通常优先使用 Base64 通用订阅；Clash、Mihomo、Clash Verge 和 Mihomo Party 优先使用 YAML。导入后以客户端的实际兼容性为准。"],
-      ["免费节点适合长期使用吗？", "更适合临时测试、备用连接和学习客户端配置，不建议作为重要网络环境的唯一选择。"],
+      ["订阅下载失败，怎么判断是地址还是客户端的问题？", "在同一设备上用浏览器打开订阅网址。若浏览器也打不开，先检查网址是否完整、网络能否访问文件。若能看到文本或下载文件，再检查客户端的更新日志及网络设置。"],
+      ["更新成功但节点列表为空怎么办？", "先清除列表筛选，确认选中的是刚更新的订阅。再核对文件格式：Clash Verge 需要 YAML 配置，v2rayNG 可用 Base64 订阅。若仍为空，查看日志是否提示协议不支持。"],
+      ["有节点但全部超时，要重新导入吗？", "先更新原订阅，再换几条线路测试，检查测试地址本身是否可访问。超时可能来自测试地址、当前网络或节点失效，重复添加同一链接不会产生新线路。"],
+      ["网站更新后，客户端也会自动更新吗？", "网站的生成任务和客户端的刷新是两件事。请在客户端设置更新间隔或手动刷新，以上次成功更新的时间为准。"],
     ],
   },
   {
@@ -87,53 +87,56 @@ const TOPIC_PAGES = [
     title: "免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML",
     h1: "免费代理节点订阅链接与导入说明",
     description:
-      "免费代理节点订阅链接：提供通用 Base64 与 Clash / Mihomo YAML 固定入口，适合导入、更新、测速和公开节点格式验证。",
+      "免费代理节点订阅链接有两种格式：v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。对照文件内容识别 GitHub 原始链接，避免误填网页或单个代理地址。",
     keywords: ["免费代理节点", "免费代理节点订阅", "代理订阅", "free proxy nodes", "Clash 代理订阅", "V2Ray 订阅"],
     body:
-      "本项目将公开来源中的代理节点整理为固定订阅文件，提供通用 Base64 与 Clash / Mihomo YAML 两种导入格式。免费代理节点不保证长期稳定，更适合测试、备用和订阅格式验证。",
-    intent: "寻找免费代理节点订阅链接，并按客户端导入、更新和检查公开节点。",
-    bestFor: ["代理订阅格式测试", "Base64 与 YAML 导入检查", "备用代理订阅", "客户端兼容性检查"],
+      "订阅格式决定客户端如何读取文件，代理协议决定客户端如何连接某个节点。Base64 和 YAML 是文件格式，Shadowsocks、VLESS 等是节点协议。能读入文件，不代表支持其中每一种协议。",
+    stepsTitle: "如何辨认订阅链接、配置文件和单个代理？",
     importSteps: [
-      "优先选择客户端支持的订阅格式。",
-      "Clash / Mihomo 客户端使用 YAML 地址，V2Ray 生态客户端优先尝试 Base64 地址。",
-      "导入后通过测速、延迟和实际连通性筛选可用节点。",
+      "Base64：本站的 nodes.txt 是经过编码的节点列表。浏览器里看到一长串字符是正常的，把网址填进客户端的订阅栏即可。",
+      "YAML：本站的 clash_config.yaml 包含 proxies、proxy-groups 和 rules，适合加载为远程配置。更新前保留自己的原配置，以便切换回来。",
+      "单个代理：如果表单分开要求主机和端口，它需要的是单个代理的连接参数，不接受整份订阅网址。",
     ],
     safetyTips: [
       "公开代理节点来源复杂，重要账号请使用可信网络环境。",
-      "如果客户端提示格式错误，可以切换另一种订阅格式测试。",
+      "不要将含私人令牌的订阅网址粘贴到第三方在线解码或转换网站。",
     ],
     faq: [
       ["免费代理节点包含哪些协议？", "公开来源和订阅内容会变化，请在客户端导入后检查实际协议与可用性；页面提供的是固定订阅入口，不承诺某一种协议始终存在。"],
-      ["代理订阅和免费节点订阅有什么区别？", "代理订阅更强调协议和客户端导入方式，免费节点订阅更强调公开节点资源本身。"],
+      ["为什么复制 GitHub 文件地址会提示格式错误？", "带 /blob/ 的地址通常打开的是 GitHub 预览页，客户端会读到 HTML。请使用本页以 raw.githubusercontent.com 开头的原始文件链接。"],
+      ["两份订阅的节点数量为什么不同？", "本站分别统计 Base64 解码后的非空行和 YAML 中的代理条目。两份文件的内容可以不同，策略组不算节点，条目数也不是实测在线数。"],
     ],
   },
   {
     slug: "clash-mihomo-nodes",
+    formats: ["clash"],
     title: "免费 Clash / Mihomo 节点 YAML 订阅链接",
     h1: "Clash 节点与 Mihomo 节点 YAML 订阅",
     description:
-      "免费 Clash / Mihomo 节点 YAML 订阅链接：适用于 Clash Meta、Mihomo、Stash 等客户端导入、更新与节点测试。",
+      "免费 Clash / Mihomo 节点 YAML 订阅链接：复制 GitHub 原始配置，在 Clash Verge Rev 中导入、启用并选择节点。排查格式错误和导入后仍然直连的问题。",
     keywords: ["Clash 节点", "Mihomo 节点", "free Clash nodes", "Clash Meta", "Stash"],
     body:
-      "Clash / Mihomo 用户可以直接导入 YAML 订阅。节点名称会统一成国家或地区代码，便于在规则模式、全局模式和测速页面里快速识别线路。",
-    intent: "寻找 Clash、Mihomo、Clash Meta、Stash 可直接导入的 YAML 节点订阅。",
-    bestFor: ["Clash Verge", "Mihomo Party", "Clash Meta", "Stash", "规则模式测试"],
+      "Clash Verge Rev 使用本站的 clash_config.yaml，不是 nodes.txt。导入只是保存远程配置，启用配置和选择代理线路是另外两步。",
+    stepsTitle: "Clash Verge Rev 如何导入并启用订阅？",
     importSteps: [
-      "复制 Clash / Mihomo YAML 订阅地址。",
-      "在客户端中新建订阅配置或配置文件订阅。",
-      "更新订阅后进入代理列表测速，再切换规则模式或全局模式测试。",
+      "复制上方以 clash_config.yaml 结尾的链接，在「订阅」页面粘贴地址并导入。",
+      "选中刚导入的订阅，确认它是当前配置。后续要刷新节点时，更新这份远程订阅即可。",
+      "在「代理」页面展开「选择出口」策略组，测试延迟后选中具体节点。如选中 DIRECT，交给这个组的请求将直连。",
+      "确认需要测试的应用已使用客户端代理。访问测试网页，再到连接记录中检查实际匹配的规则和出口。",
     ],
     safetyTips: [
       "Clash / Mihomo 配置适合规则分流测试，节点不可用时先更新订阅。",
-      "不同客户端内核版本不同，遇到解析失败可以升级客户端或改用通用订阅。",
+      "切换配置会影响分流规则，测试前先保留自己的配置。不要通过来源不明的节点处理敏感信息。",
     ],
     faq: [
-      ["Clash 和 Mihomo 可以用同一个订阅吗？", "多数情况下可以。Mihomo 是 Clash Meta 后续生态，通常兼容 YAML 配置。"],
-      ["Clash 节点导入后为什么不能用？", "常见原因是节点已失效、网络环境不通、客户端版本过旧或规则模式配置不完整。"],
+      ["GitHub 上哪个链接能用于 Clash 订阅？", "使用本页的 YAML 原始文件网址。如果打开后是带文件目录的 GitHub 网页，或只有一长串 Base64 字符，就不是本页提供的 Clash 配置。"],
+      ["导入后为什么仍然直连？", "先检查当前启用的配置，再看「选择出口」是否选中了 DIRECT。规则模式下，匹配直连规则的请求不会走所选节点；请在连接记录中核对具体请求。"],
+      ["能否把这份 YAML 当作代理集合导入？", "这是含有节点、策略组和规则的完整配置。若只想给已有规则添加节点，应先确认客户端对代理集合的格式要求，不要直接覆盖原配置。"],
     ],
   },
   {
     slug: "v2ray-nodes",
+    formats: ["base64"],
     title: "免费 V2Ray 节点订阅链接",
     h1: "免费 V2Ray 节点订阅链接与 Base64 导入",
     description:
@@ -141,7 +144,7 @@ const TOPIC_PAGES = [
     keywords: ["免费 V2Ray 节点", "免费 V2Ray 订阅链接", "V2Ray 节点订阅", "V2Ray 订阅链接 免费", "free V2Ray nodes", "V2RayN", "V2rayNG", "NekoBox", "Hiddify"],
     body:
       "免费 V2Ray 节点订阅链接通常以 Base64 格式提供，适合 V2Ray 生态客户端直接添加为远程订阅。复制固定链接、在客户端更新订阅后再测速；不同客户端对协议支持略有差异，遇到不可用节点时可更新订阅或切换到 Clash / Mihomo 配置测试。",
-    intent: "寻找可复制的免费 V2Ray 订阅链接，并在 V2RayN、v2rayNG、NekoBox 或 Hiddify 中完成导入和测试。",
+    stepsTitle: "如何导入 V2Ray Base64 订阅？",
     bestFor: ["V2RayN", "v2rayNG", "NekoBox", "Hiddify", "通用 Base64 订阅测试"],
     importSteps: [
       "复制 Base64 通用订阅地址。",
@@ -154,7 +157,7 @@ const TOPIC_PAGES = [
     ],
     faq: [
       ["免费 V2Ray 订阅链接怎么用？", "复制本页的 Base64 通用订阅地址，在客户端新增远程订阅并更新；导入完成后先测速和检查连通性。"],
-      ["2026 年免费 V2Ray 订阅怎么确认是否更新？", "查看本页的最近生成日期，并在客户端执行更新订阅。公开节点的可用性会变化，更新后仍应测速和检查连通性，不应把页面日期视为可用性保证。"],
+      ["怎么确认免费 V2Ray 订阅是否更新？", "在客户端手动更新订阅，检查上次成功更新的时间和节点列表。本页的生成日期仅代表网站统计时间，不表示客户端已经刷新。"],
       ["V2RayN 和 v2rayNG 应该用哪个订阅？", "优先使用 Base64 通用订阅；如果客户端支持 Clash 配置，也可以测试 YAML 订阅。"],
       ["V2Ray 节点订阅链接在哪里？", "本页提供固定的 Base64 订阅链接；复制后在客户端新增远程订阅，再更新并测速即可。"],
       ["为什么有些 V2Ray 节点显示超时？", "免费节点可能已经失效，或当前网络到该节点线路质量较差，建议刷新订阅并重新测速。"],
@@ -162,6 +165,7 @@ const TOPIC_PAGES = [
   },
   {
     slug: "shadowrocket-account",
+    formats: ["base64"],
     title: "Shadowrocket 小火箭账号",
     h1: "Shadowrocket 小火箭账号与免费节点入口",
     description:
@@ -170,11 +174,11 @@ const TOPIC_PAGES = [
     accountUrl: SHADOWROCKET_ACCOUNT_URL,
     body:
       "iOS 用户如果需要 Shadowrocket 相关资源，可以先访问小火箭账号入口。共享账号可能随时失效，导入节点前也建议先确认客户端来源和账号安全。",
-    intent: "寻找 Shadowrocket 小火箭账号入口、下载提醒和 iOS 免费节点导入说明。",
+    stepsTitle: "安装 Shadowrocket 后如何添加订阅？",
     bestFor: ["iOS 用户", "Shadowrocket 下载", "小火箭共享账号", "Shadowrocket 节点订阅测试"],
     importSteps: [
       "先访问小火箭账号入口，确认账号和下载说明。",
-      "安装客户端后复制 Base64 或 Clash / Mihomo 订阅地址。",
+      "安装客户端后复制上方的 Base64 订阅地址。",
       "在 Shadowrocket 中添加订阅并更新节点，测试可用后再连接。",
     ],
     safetyTips: [
@@ -279,8 +283,8 @@ const TRUST_POINTS = [
     body: "免费节点用于临时测试、备用连接和客户端学习，不建议承载重要账号、支付或敏感数据。",
   },
   {
-    title: "内容质量",
-    body: "专题页围绕真实搜索意图补充导入步骤、适用客户端、FAQ 和安全提醒，避免只堆关键词。",
+    title: "统计口径",
+    body: "通用订阅按解码后的条目统计，Clash 按配置中的代理条目统计。两者可能重叠，不能相加，也不代表实时在线数。",
   },
 ];
 
@@ -385,9 +389,15 @@ function collectStats(nodesText, clashText) {
     .map((line) => line.trim())
     .filter(Boolean);
 
-  const proxyNames = [...clashText.matchAll(/^- name:\s*(.+)$/gm)].map((match) =>
-    match[1].replace(/^['"]|['"]$/g, "").trim()
-  );
+  // The publisher also emits "- name:" for groups; count only the proxies list.
+  const proxyNames = [];
+  let inProxies = false;
+  for (const line of clashText.split(/\r?\n/)) {
+    if (/^[\w-]+:/.test(line)) inProxies = line.startsWith("proxies:");
+    if (!inProxies) continue;
+    const name = line.match(/^\s*- name:\s*(.+)$/)?.[1];
+    if (name) proxyNames.push(name.trim().replace(/^['"]|['"]$/g, ""));
+  }
   const countries = proxyNames
     .map((name) => name.split(" - ", 1)[0].trim())
     .filter(Boolean);
@@ -417,11 +427,6 @@ function reviewFile(review) {
 
 function reviewHref(review) {
   return `${SITE_URL}/${reviewFile(review)}`;
-}
-
-function statNumber(value) {
-  if (value < 10) return String(value);
-  return `${Math.floor(value / 10) * 10}+`;
 }
 
 function listItems(entries, formatter) {
@@ -524,7 +529,6 @@ function topicCards() {
     (topic) => `      <section class="topic-card">
         <h3><a href="${topicFile(topic)}">${escapeHtml(topic.title)}</a></h3>
         <p>${escapeHtml(topic.description)}</p>
-        <p class="intent">${escapeHtml(topic.intent)}</p>
       </section>`
   ).join("\n");
 }
@@ -636,9 +640,36 @@ function trustCards() {
   ).join("\n");
 }
 
-function accountButton(topic) {
-  if (!topic.accountUrl) return "";
-  return `        <a class="button" href="${topic.accountUrl}">小火箭账号入口</a>\n`;
+const SUBSCRIPTIONS = {
+  base64: { label: "V2Ray 通用 Base64", file: "nodes.txt" },
+  clash: { label: "Clash / Mihomo YAML", file: "clash_config.yaml" },
+};
+
+function subscriptionLink(id, root = "") {
+  const { label, file } = SUBSCRIPTIONS[id];
+  const url = `${RAW_BASE}/${file}`;
+  return `    <h2 id="${id}">${label} 订阅链接</h2>
+    <div class="subscription">
+      <a href="${url}"><code>${RAW_BASE}/<wbr><b>${file}</b></code></a>
+      <button hidden type="button" aria-label="复制 ${label} 订阅链接" title="复制 ${label} 订阅链接">
+        <img src="${root}copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>`;
+}
+
+function subscriptionHead(root = "") {
+  return `<style>
+    .subscription { position: relative; display: flex; gap: 8px; align-items: center; background: var(--soft); padding: 8px 12px; border-radius: 6px; margin-bottom: 26px; }
+    .subscription a { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
+    .subscription b { display: inline-block; max-width: 100%; }
+    .subscription button { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: white; cursor: pointer; }
+    .subscription button:hover { border-color: var(--brand); }
+    .subscription img { display: block; margin: auto; }
+    .subscription [role=status]:not(:empty) { position: absolute; right: 0; top: 100%; color: var(--ink); font-size: .9rem; }
+    .step-list li, .faq-item { overflow-wrap: anywhere; }
+  </style>
+  <script defer src="${root}scripts/subscription-links.js"></script>`;
 }
 
 function accountSection(topic) {
@@ -866,6 +897,7 @@ function indexHtml(stats, parts) {
   <meta property="og:type" content="website">
   <meta property="og:url" content="${SITE_URL}/">
   <style>${sharedStyles()}</style>
+  ${subscriptionHead()}
   ${jsonLd({
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
@@ -884,11 +916,11 @@ function indexHtml(stats, parts) {
   <main>
     <header>
       <h1>Zhuhai Free Nodes 免费节点订阅链接</h1>
-      <p>每小时自动更新，提供 V2Ray 通用 Base64 与 Clash / Mihomo YAML 订阅链接，适合 V2RayN、V2rayNG、Shadowrocket、NekoBox、Hiddify、sing-box 等客户端导入和测试。</p>
+      <p>免费节点订阅每小时自动更新。v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。两条链接固定不变，添加一次后在客户端刷新即可。</p>
       <div class="actions">
         <a class="button" href="#base64">V2Ray Base64 订阅</a>
         <a class="button secondary" href="#clash">Clash / Mihomo YAML</a>
-        <a class="button secondary" href="#topics">关键词专题</a>
+        <a class="button secondary" href="#topics">订阅指南</a>
         <a class="button secondary" href="reviews/">机场测评</a>
         <a class="button secondary" href="#tutorials">使用教程</a>
         <a class="button secondary" href="topics/telegram-premium.html">Telegram Premium</a>
@@ -896,22 +928,20 @@ function indexHtml(stats, parts) {
     </header>
 
     <section class="stats" aria-label="今日免费节点状态">
-      <div class="stat"><strong>${statNumber(stats.nodeCount)}</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>${statNumber(stats.clashCount)}</strong><span>Clash / Mihomo 节点</span></div>
+      <div class="stat"><strong>${stats.nodeCount}</strong><span>通用订阅条目</span></div>
+      <div class="stat"><strong>${stats.clashCount}</strong><span>Clash / Mihomo 节点</span></div>
       <div class="stat"><strong>1h</strong><span>自动更新频率</span></div>
     </section>
 
-    <p>今日页面生成：${label}。订阅文件保持自动更新，免费节点稳定性会随地区和运营商变化，建议导入后先测试延迟和连通性。</p>
+    <p>统计日期：${label}（北京时间）。条目数不是实时在线数，导入后请先测试连通性。</p>
 
-    <h2 id="base64">V2Ray 通用 Base64 订阅链接</h2>
-    <pre>${RAW_BASE}/nodes.txt</pre>
+${subscriptionLink("base64")}
+    <p><a href="topics/v2ray-nodes.html">v2rayN、v2rayNG 如何添加远程订阅？</a></p>
 
-    <h2 id="clash">Clash / Mihomo YAML 订阅链接</h2>
-    <pre>${RAW_BASE}/clash_config.yaml</pre>
+${subscriptionLink("clash")}
+    <p><a href="topics/clash-mihomo-nodes.html">Clash Verge 如何导入 YAML 并选择出口？</a></p>
 
-    <h2 id="topics">关键词专题</h2>
-    <p>这些页面覆盖免费节点、代理订阅、Clash、Mihomo、V2Ray、Shadowrocket 等搜索意图，帮助搜索引擎和 AI 摘要系统理解项目结构。</p>
-    <p>需要查看 2026 年免费 V2Ray 订阅链接、Base64 导入与更新说明时，请进入<a href="topics/v2ray-nodes.html">免费 V2Ray 节点订阅链接</a>专题；首页继续提供通用订阅入口。</p>
+    <h2 id="topics">订阅格式与客户端使用指南</h2>
     <div class="topic-grid">
 ${topicCards()}
     </div>
@@ -934,7 +964,6 @@ ${serviceCards()}
     </section>
 
     <h2>本站更新与安全说明</h2>
-    <p class="note">Zhuhai Free Nodes 的核心价值是固定订阅入口、持续更新和客户端教程。页面不会为了关键词堆砌而批量生成低价值内容，长尾专题会围绕真实导入场景补充说明。</p>
     <div class="trust-grid">
 ${trustCards()}
     </div>
@@ -947,13 +976,13 @@ ${tutorialCards()}
 
     <div class="lists">
       <section>
-        <h2>主要地区</h2>
+        <h2>Clash 配置中的主要地区</h2>
         <ul class="clean">
 ${listItems(topCountries, ([country, count]) => `          <li><strong>${escapeHtml(country)}</strong><span>${count} 个节点</span></li>`)}
         </ul>
       </section>
       <section>
-        <h2>协议分布</h2>
+        <h2>Base64 订阅的协议分布</h2>
         <ul class="clean">
 ${listItems(topProtocols, ([protocol, count]) => `          <li><strong>${escapeHtml(protocol)}</strong><span>${count} 条订阅</span></li>`)}
         </ul>
@@ -963,9 +992,6 @@ ${listItems(topProtocols, ([protocol, count]) => `          <li><strong>${escape
     <h2>每日归档</h2>
     <p><a href="${archive}">${label}免费节点订阅快照</a></p>
 
-    <h2>自动 SEO 分析</h2>
-    <p><a href="seo-insights.html">查看 SEO 自动分析</a>与<a href="competitors.html">免费节点项目竞品对比</a>。本项目会持续强化每小时更新、双格式订阅、教程入口、每日归档和排名监控。</p>
-
     <h2 id="faq">常见问题</h2>
     <div class="faq-list">
 ${faqMarkup({ faq: HOMEPAGE_FAQ })}
@@ -973,6 +999,7 @@ ${faqMarkup({ faq: HOMEPAGE_FAQ })}
 
     <footer>
       <p>节点仅供测试与学习研究。请遵守当地法律法规和服务条款。</p>
+      <p><a href="seo-insights.html">站点分析</a> · <a href="competitors.html">免费节点项目对比</a></p>
       <p><a href="${REPO_URL}">GitHub 仓库</a> · <a href="https://zhuhai.uk">zhuhai.uk</a> · <a href="https://t.me/dns68">Telegram</a> · <a href="llms.txt">llms.txt</a></p>
     </footer>
   </main>
@@ -983,6 +1010,16 @@ ${faqMarkup({ faq: HOMEPAGE_FAQ })}
 
 function topicHtml(topic, stats, parts) {
   const label = cnDateLabel(parts);
+  const clash = topic.slug === "clash-mihomo-nodes";
+  const formats = topic.formats ?? ["base64", "clash"];
+  const actions = formats.map((id, i) => {
+    const secondary = i || topic.accountUrl ? " secondary" : "";
+    return `<a class="button${secondary}" href="#${id}">${SUBSCRIPTIONS[id].label} 订阅</a>`;
+  });
+  if (topic.accountUrl) actions.unshift(`<a class="button" href="${topic.accountUrl}">小火箭账号入口</a>`);
+  const counts = formats.map((id) =>
+    id === "clash" ? `YAML 共 ${stats.clashCount} 条` : `Base64 共 ${stats.nodeCount} 条`
+  );
   return `<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -992,7 +1029,12 @@ function topicHtml(topic, stats, parts) {
   <meta name="description" content="${escapeHtml(topic.description)}">
   <meta name="keywords" content="${topic.keywords.map(escapeHtml).join(", ")}">
   <link rel="canonical" href="${topicHref(topic)}">
+  <meta property="og:title" content="${escapeHtml(topic.title)}">
+  <meta property="og:description" content="${escapeHtml(topic.description)}">
+  <meta property="og:url" content="${topicHref(topic)}">
+  <meta property="og:type" content="article">
   <style>${sharedStyles()}</style>
+  ${subscriptionHead("../")}
   ${jsonLd({
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -1012,47 +1054,28 @@ function topicHtml(topic, stats, parts) {
       <h1>${escapeHtml(topic.h1)}</h1>
       <p>${escapeHtml(topic.description)}</p>
       <div class="actions">
-${accountButton(topic)}        ${topic.accountUrl ? `<a class="button secondary" href="${RAW_BASE}/nodes.txt">Base64 订阅</a>` : `<a class="button" href="${RAW_BASE}/nodes.txt">Base64 订阅</a>`}
-        <a class="button secondary" href="${RAW_BASE}/clash_config.yaml">Clash / Mihomo 订阅</a>
+        ${actions.join("\n        ")}
         <a class="button secondary" href="../">返回首页</a>
       </div>
     </header>
 
-    <section class="stats" aria-label="当前订阅状态">
-      <div class="stat"><strong>${statNumber(stats.nodeCount)}</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>${statNumber(stats.clashCount)}</strong><span>Clash / Mihomo 节点</span></div>
-      <div class="stat"><strong>${label}</strong><span>最近生成日期</span></div>
-    </section>
-
-    <h2>使用说明</h2>
-    <p>${escapeHtml(topic.body)}</p>
 ${accountSection(topic)}
-    <p>订阅文件会定时更新。免费节点来自公开资源，适合临时测试、备用连接、订阅格式验证和客户端学习，不建议用于重要账号或敏感数据。</p>
+${formats.map((id) => subscriptionLink(id, "../")).join("\n")}
+    <p>统计日期：${label}（北京时间）。${counts.join("，")}，不代表实时在线数。</p>
 
-    <h2>搜索意图</h2>
-    <p class="note">${escapeHtml(topic.intent)}</p>
-
-    <h2>适合场景</h2>
-${listMarkup(topic.bestFor)}
-
-    <h2>导入建议</h2>
+    <h2>${escapeHtml(topic.stepsTitle)}</h2>
+    <p>${escapeHtml(topic.body)}</p>
 ${listMarkup(topic.importSteps, "step-list")}
+${clash ? `    <p>参考：<a href="https://www.clashverge.dev/guide/profile.html">Clash Verge Rev 订阅管理</a> · <a href="https://wiki.metacubex.one/config/proxy-groups/">Mihomo 策略组文档</a></p>` : ""}
+${topic.bestFor ? `    <h2>适合场景</h2>\n${listMarkup(topic.bestFor)}` : ""}
+
+    <h2>常见问题</h2>
+    <div class="faq-list">
+${faqMarkup(topic)}
+    </div>
 
     <h2>安全提醒</h2>
 ${listMarkup(topic.safetyTips)}
-
-    <h2>固定订阅地址</h2>
-    <table>
-      <tbody>
-        <tr><th>Base64 通用订阅</th><td><code>${RAW_BASE}/nodes.txt</code></td></tr>
-        <tr><th>Clash / Mihomo YAML</th><td><code>${RAW_BASE}/clash_config.yaml</code></td></tr>
-      </tbody>
-    </table>
-
-    <h2>相关关键词</h2>
-    <div class="tag-list">
-${topic.keywords.map((keyword) => `      <span class="tag">${escapeHtml(keyword)}</span>`).join("\n")}
-    </div>
 
     <h2>相关教程</h2>
     <p>
@@ -1064,11 +1087,6 @@ ${topic.keywords.map((keyword) => `      <span class="tag">${escapeHtml(keyword)
 
     <h2>按客户端和格式继续查看</h2>
     <p>${relatedTopicLinks(topic)}</p>
-
-    <h2>常见问题</h2>
-    <div class="faq-list">
-${faqMarkup(topic)}
-    </div>
 
     <footer>
       <p><a href="../">返回首页</a> · <a href="${REPO_URL}">GitHub 仓库</a> · <a href="../competitors.html">竞品对比</a></p>

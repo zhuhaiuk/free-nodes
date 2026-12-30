@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML - Zhuhai Free Nodes</title>
-  <meta name="description" content="免费代理节点订阅链接：提供通用 Base64 与 Clash / Mihomo YAML 固定入口，适合导入、更新、测速和公开节点格式验证。">
+  <meta name="description" content="免费代理节点订阅链接有两种格式：v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。对照文件内容识别 GitHub 原始链接，避免误填网页或单个代理地址。">
   <meta name="keywords" content="免费代理节点, 免费代理节点订阅, 代理订阅, free proxy nodes, Clash 代理订阅, V2Ray 订阅">
   <link rel="canonical" href="https://nodes.zhuhai.uk/topics/free-proxy-nodes.html">
+  <meta property="og:title" content="免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML">
+  <meta property="og:description" content="免费代理节点订阅链接有两种格式：v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。对照文件内容识别 GitHub 原始链接，避免误填网页或单个代理地址。">
+  <meta property="og:url" content="https://nodes.zhuhai.uk/topics/free-proxy-nodes.html">
+  <meta property="og:type" content="article">
   <style>
     :root { color-scheme: light; --ink: #172033; --muted: #586174; --line: #d9e0ea; --brand: #1268d6; --soft: #f4f7fb; --ok: #137a4b; }
     * { box-sizing: border-box; }
@@ -76,12 +80,23 @@
     @media (max-width: 900px) { .tutorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 720px) { .stats, .lists, .topic-grid, .competitor-grid, .tutorial-grid, .trust-grid, .pricing-grid { grid-template-columns: 1fr; } main { padding-top: 24px; } .premium-visual { grid-template-columns: 1fr; } }
   </style>
+  <style>
+    .subscription { position: relative; display: flex; gap: 8px; align-items: center; background: var(--soft); padding: 8px 12px; border-radius: 6px; margin-bottom: 26px; }
+    .subscription a { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
+    .subscription b { display: inline-block; max-width: 100%; }
+    .subscription button { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: white; cursor: pointer; }
+    .subscription button:hover { border-color: var(--brand); }
+    .subscription img { display: block; margin: auto; }
+    .subscription [role=status]:not(:empty) { position: absolute; right: 0; top: 100%; color: var(--ink); font-size: .9rem; }
+    .step-list li, .faq-item { overflow-wrap: anywhere; }
+  </style>
+  <script defer src="../scripts/subscription-links.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML - Zhuhai Free Nodes",
-  "description": "免费代理节点订阅链接：提供通用 Base64 与 Clash / Mihomo YAML 固定入口，适合导入、更新、测速和公开节点格式验证。",
+  "description": "免费代理节点订阅链接有两种格式：v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。对照文件内容识别 GitHub 原始链接，避免误填网页或单个代理地址。",
   "url": "https://nodes.zhuhai.uk/topics/free-proxy-nodes.html",
   "dateModified": "2026-12-30",
   "isPartOf": {
@@ -107,10 +122,18 @@
     },
     {
       "@type": "Question",
-      "name": "代理订阅和免费节点订阅有什么区别？",
+      "name": "为什么复制 GitHub 文件地址会提示格式错误？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "代理订阅更强调协议和客户端导入方式，免费节点订阅更强调公开节点资源本身。"
+        "text": "带 /blob/ 的地址通常打开的是 GitHub 预览页，客户端会读到 HTML。请使用本页以 raw.githubusercontent.com 开头的原始文件链接。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "两份订阅的节点数量为什么不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本站分别统计 Base64 解码后的非空行和 YAML 中的代理条目。两份文件的内容可以不同，策略组不算节点，条目数也不是实测在线数。"
       }
     }
   ]
@@ -141,66 +164,64 @@
   <main>
     <header>
       <h1>免费代理节点订阅链接与导入说明</h1>
-      <p>免费代理节点订阅链接：提供通用 Base64 与 Clash / Mihomo YAML 固定入口，适合导入、更新、测速和公开节点格式验证。</p>
+      <p>免费代理节点订阅链接有两种格式：v2rayN、v2rayNG 选 Base64，Clash Verge、Mihomo 选 YAML。对照文件内容识别 GitHub 原始链接，避免误填网页或单个代理地址。</p>
       <div class="actions">
-        <a class="button" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt">Base64 订阅</a>
-        <a class="button secondary" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml">Clash / Mihomo 订阅</a>
+        <a class="button" href="#base64">V2Ray 通用 Base64 订阅</a>
+        <a class="button secondary" href="#clash">Clash / Mihomo YAML 订阅</a>
         <a class="button secondary" href="../">返回首页</a>
       </div>
     </header>
 
-    <section class="stats" aria-label="当前订阅状态">
-      <div class="stat"><strong>20+</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>20+</strong><span>Clash / Mihomo 节点</span></div>
-      <div class="stat"><strong>2026年12月30日</strong><span>最近生成日期</span></div>
-    </section>
 
-    <h2>使用说明</h2>
-    <p>本项目将公开来源中的代理节点整理为固定订阅文件，提供通用 Base64 与 Clash / Mihomo YAML 两种导入格式。免费代理节点不保证长期稳定，更适合测试、备用和订阅格式验证。</p>
+    <h2 id="base64">V2Ray 通用 Base64 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>nodes.txt</b></code></a>
+      <button hidden type="button" aria-label="复制 V2Ray 通用 Base64 订阅链接" title="复制 V2Ray 通用 Base64 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <h2 id="clash">Clash / Mihomo YAML 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>clash_config.yaml</b></code></a>
+      <button hidden type="button" aria-label="复制 Clash / Mihomo YAML 订阅链接" title="复制 Clash / Mihomo YAML 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <p>统计日期：2026年12月30日（北京时间）。Base64 共 26 条，YAML 共 31 条，不代表实时在线数。</p>
 
-    <p>订阅文件会定时更新。免费节点来自公开资源，适合临时测试、备用连接、订阅格式验证和客户端学习，不建议用于重要账号或敏感数据。</p>
-
-    <h2>搜索意图</h2>
-    <p class="note">寻找免费代理节点订阅链接，并按客户端导入、更新和检查公开节点。</p>
-
-    <h2>适合场景</h2>
-<ul>
-      <li>代理订阅格式测试</li>
-      <li>Base64 与 YAML 导入检查</li>
-      <li>备用代理订阅</li>
-      <li>客户端兼容性检查</li>
-    </ul>
-
-    <h2>导入建议</h2>
+    <h2>如何辨认订阅链接、配置文件和单个代理？</h2>
+    <p>订阅格式决定客户端如何读取文件，代理协议决定客户端如何连接某个节点。Base64 和 YAML 是文件格式，Shadowsocks、VLESS 等是节点协议。能读入文件，不代表支持其中每一种协议。</p>
 <ul class="step-list">
-      <li>优先选择客户端支持的订阅格式。</li>
-      <li>Clash / Mihomo 客户端使用 YAML 地址，V2Ray 生态客户端优先尝试 Base64 地址。</li>
-      <li>导入后通过测速、延迟和实际连通性筛选可用节点。</li>
+      <li>Base64：本站的 nodes.txt 是经过编码的节点列表。浏览器里看到一长串字符是正常的，把网址填进客户端的订阅栏即可。</li>
+      <li>YAML：本站的 clash_config.yaml 包含 proxies、proxy-groups 和 rules，适合加载为远程配置。更新前保留自己的原配置，以便切换回来。</li>
+      <li>单个代理：如果表单分开要求主机和端口，它需要的是单个代理的连接参数，不接受整份订阅网址。</li>
     </ul>
+
+
+
+    <h2>常见问题</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <strong>免费代理节点包含哪些协议？</strong>
+        <p>公开来源和订阅内容会变化，请在客户端导入后检查实际协议与可用性；页面提供的是固定订阅入口，不承诺某一种协议始终存在。</p>
+      </div>
+      <div class="faq-item">
+        <strong>为什么复制 GitHub 文件地址会提示格式错误？</strong>
+        <p>带 /blob/ 的地址通常打开的是 GitHub 预览页，客户端会读到 HTML。请使用本页以 raw.githubusercontent.com 开头的原始文件链接。</p>
+      </div>
+      <div class="faq-item">
+        <strong>两份订阅的节点数量为什么不同？</strong>
+        <p>本站分别统计 Base64 解码后的非空行和 YAML 中的代理条目。两份文件的内容可以不同，策略组不算节点，条目数也不是实测在线数。</p>
+      </div>
+    </div>
 
     <h2>安全提醒</h2>
 <ul>
       <li>公开代理节点来源复杂，重要账号请使用可信网络环境。</li>
-      <li>如果客户端提示格式错误，可以切换另一种订阅格式测试。</li>
+      <li>不要将含私人令牌的订阅网址粘贴到第三方在线解码或转换网站。</li>
     </ul>
-
-    <h2>固定订阅地址</h2>
-    <table>
-      <tbody>
-        <tr><th>Base64 通用订阅</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt</code></td></tr>
-        <tr><th>Clash / Mihomo YAML</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml</code></td></tr>
-      </tbody>
-    </table>
-
-    <h2>相关关键词</h2>
-    <div class="tag-list">
-      <span class="tag">免费代理节点</span>
-      <span class="tag">免费代理节点订阅</span>
-      <span class="tag">代理订阅</span>
-      <span class="tag">free proxy nodes</span>
-      <span class="tag">Clash 代理订阅</span>
-      <span class="tag">V2Ray 订阅</span>
-    </div>
 
     <h2>相关教程</h2>
     <p>
@@ -212,18 +233,6 @@
 
     <h2>按客户端和格式继续查看</h2>
     <p><a href="free-nodes.html">免费节点订阅使用指南：导入、更新与测试</a> · <a href="clash-mihomo-nodes.html">免费 Clash / Mihomo 节点 YAML 订阅链接</a> · <a href="v2ray-nodes.html">免费 V2Ray 节点订阅链接</a> · <a href="shadowrocket-account.html">Shadowrocket 小火箭账号</a></p>
-
-    <h2>常见问题</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <strong>免费代理节点包含哪些协议？</strong>
-        <p>公开来源和订阅内容会变化，请在客户端导入后检查实际协议与可用性；页面提供的是固定订阅入口，不承诺某一种协议始终存在。</p>
-      </div>
-      <div class="faq-item">
-        <strong>代理订阅和免费节点订阅有什么区别？</strong>
-        <p>代理订阅更强调协议和客户端导入方式，免费节点订阅更强调公开节点资源本身。</p>
-      </div>
-    </div>
 
     <footer>
       <p><a href="../">返回首页</a> · <a href="https://github.com/zhuhaiuk/free-nodes">GitHub 仓库</a> · <a href="../competitors.html">竞品对比</a></p>

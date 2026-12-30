@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>免费 Clash / Mihomo 节点 YAML 订阅链接 - Zhuhai Free Nodes</title>
-  <meta name="description" content="免费 Clash / Mihomo 节点 YAML 订阅链接：适用于 Clash Meta、Mihomo、Stash 等客户端导入、更新与节点测试。">
+  <meta name="description" content="免费 Clash / Mihomo 节点 YAML 订阅链接：复制 GitHub 原始配置，在 Clash Verge Rev 中导入、启用并选择节点。排查格式错误和导入后仍然直连的问题。">
   <meta name="keywords" content="Clash 节点, Mihomo 节点, free Clash nodes, Clash Meta, Stash">
   <link rel="canonical" href="https://nodes.zhuhai.uk/topics/clash-mihomo-nodes.html">
+  <meta property="og:title" content="免费 Clash / Mihomo 节点 YAML 订阅链接">
+  <meta property="og:description" content="免费 Clash / Mihomo 节点 YAML 订阅链接：复制 GitHub 原始配置，在 Clash Verge Rev 中导入、启用并选择节点。排查格式错误和导入后仍然直连的问题。">
+  <meta property="og:url" content="https://nodes.zhuhai.uk/topics/clash-mihomo-nodes.html">
+  <meta property="og:type" content="article">
   <style>
     :root { color-scheme: light; --ink: #172033; --muted: #586174; --line: #d9e0ea; --brand: #1268d6; --soft: #f4f7fb; --ok: #137a4b; }
     * { box-sizing: border-box; }
@@ -76,12 +80,23 @@
     @media (max-width: 900px) { .tutorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 720px) { .stats, .lists, .topic-grid, .competitor-grid, .tutorial-grid, .trust-grid, .pricing-grid { grid-template-columns: 1fr; } main { padding-top: 24px; } .premium-visual { grid-template-columns: 1fr; } }
   </style>
+  <style>
+    .subscription { position: relative; display: flex; gap: 8px; align-items: center; background: var(--soft); padding: 8px 12px; border-radius: 6px; margin-bottom: 26px; }
+    .subscription a { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
+    .subscription b { display: inline-block; max-width: 100%; }
+    .subscription button { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: white; cursor: pointer; }
+    .subscription button:hover { border-color: var(--brand); }
+    .subscription img { display: block; margin: auto; }
+    .subscription [role=status]:not(:empty) { position: absolute; right: 0; top: 100%; color: var(--ink); font-size: .9rem; }
+    .step-list li, .faq-item { overflow-wrap: anywhere; }
+  </style>
+  <script defer src="../scripts/subscription-links.js"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "免费 Clash / Mihomo 节点 YAML 订阅链接 - Zhuhai Free Nodes",
-  "description": "免费 Clash / Mihomo 节点 YAML 订阅链接：适用于 Clash Meta、Mihomo、Stash 等客户端导入、更新与节点测试。",
+  "description": "免费 Clash / Mihomo 节点 YAML 订阅链接：复制 GitHub 原始配置，在 Clash Verge Rev 中导入、启用并选择节点。排查格式错误和导入后仍然直连的问题。",
   "url": "https://nodes.zhuhai.uk/topics/clash-mihomo-nodes.html",
   "dateModified": "2026-12-30",
   "isPartOf": {
@@ -99,18 +114,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Clash 和 Mihomo 可以用同一个订阅吗？",
+      "name": "GitHub 上哪个链接能用于 Clash 订阅？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "多数情况下可以。Mihomo 是 Clash Meta 后续生态，通常兼容 YAML 配置。"
+        "text": "使用本页的 YAML 原始文件网址。如果打开后是带文件目录的 GitHub 网页，或只有一长串 Base64 字符，就不是本页提供的 Clash 配置。"
       }
     },
     {
       "@type": "Question",
-      "name": "Clash 节点导入后为什么不能用？",
+      "name": "导入后为什么仍然直连？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "常见原因是节点已失效、网络环境不通、客户端版本过旧或规则模式配置不完整。"
+        "text": "先检查当前启用的配置，再看「选择出口」是否选中了 DIRECT。规则模式下，匹配直连规则的请求不会走所选节点；请在连接记录中核对具体请求。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能否把这份 YAML 当作代理集合导入？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "这是含有节点、策略组和规则的完整配置。若只想给已有规则添加节点，应先确认客户端对代理集合的格式要求，不要直接覆盖原配置。"
       }
     }
   ]
@@ -141,66 +164,56 @@
   <main>
     <header>
       <h1>Clash 节点与 Mihomo 节点 YAML 订阅</h1>
-      <p>免费 Clash / Mihomo 节点 YAML 订阅链接：适用于 Clash Meta、Mihomo、Stash 等客户端导入、更新与节点测试。</p>
+      <p>免费 Clash / Mihomo 节点 YAML 订阅链接：复制 GitHub 原始配置，在 Clash Verge Rev 中导入、启用并选择节点。排查格式错误和导入后仍然直连的问题。</p>
       <div class="actions">
-        <a class="button" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt">Base64 订阅</a>
-        <a class="button secondary" href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml">Clash / Mihomo 订阅</a>
+        <a class="button" href="#clash">Clash / Mihomo YAML 订阅</a>
         <a class="button secondary" href="../">返回首页</a>
       </div>
     </header>
 
-    <section class="stats" aria-label="当前订阅状态">
-      <div class="stat"><strong>20+</strong><span>通用订阅节点</span></div>
-      <div class="stat"><strong>20+</strong><span>Clash / Mihomo 节点</span></div>
-      <div class="stat"><strong>2026年12月30日</strong><span>最近生成日期</span></div>
-    </section>
 
-    <h2>使用说明</h2>
-    <p>Clash / Mihomo 用户可以直接导入 YAML 订阅。节点名称会统一成国家或地区代码，便于在规则模式、全局模式和测速页面里快速识别线路。</p>
+    <h2 id="clash">Clash / Mihomo YAML 订阅链接</h2>
+    <div class="subscription">
+      <a href="https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml"><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/<wbr><b>clash_config.yaml</b></code></a>
+      <button hidden type="button" aria-label="复制 Clash / Mihomo YAML 订阅链接" title="复制 Clash / Mihomo YAML 订阅链接">
+        <img src="../copy.svg" width="20" height="20" alt="">
+      </button>
+      <span role="status"></span>
+    </div>
+    <p>统计日期：2026年12月30日（北京时间）。YAML 共 31 条，不代表实时在线数。</p>
 
-    <p>订阅文件会定时更新。免费节点来自公开资源，适合临时测试、备用连接、订阅格式验证和客户端学习，不建议用于重要账号或敏感数据。</p>
-
-    <h2>搜索意图</h2>
-    <p class="note">寻找 Clash、Mihomo、Clash Meta、Stash 可直接导入的 YAML 节点订阅。</p>
-
-    <h2>适合场景</h2>
-<ul>
-      <li>Clash Verge</li>
-      <li>Mihomo Party</li>
-      <li>Clash Meta</li>
-      <li>Stash</li>
-      <li>规则模式测试</li>
-    </ul>
-
-    <h2>导入建议</h2>
+    <h2>Clash Verge Rev 如何导入并启用订阅？</h2>
+    <p>Clash Verge Rev 使用本站的 clash_config.yaml，不是 nodes.txt。导入只是保存远程配置，启用配置和选择代理线路是另外两步。</p>
 <ul class="step-list">
-      <li>复制 Clash / Mihomo YAML 订阅地址。</li>
-      <li>在客户端中新建订阅配置或配置文件订阅。</li>
-      <li>更新订阅后进入代理列表测速，再切换规则模式或全局模式测试。</li>
+      <li>复制上方以 clash_config.yaml 结尾的链接，在「订阅」页面粘贴地址并导入。</li>
+      <li>选中刚导入的订阅，确认它是当前配置。后续要刷新节点时，更新这份远程订阅即可。</li>
+      <li>在「代理」页面展开「选择出口」策略组，测试延迟后选中具体节点。如选中 DIRECT，交给这个组的请求将直连。</li>
+      <li>确认需要测试的应用已使用客户端代理。访问测试网页，再到连接记录中检查实际匹配的规则和出口。</li>
     </ul>
+    <p>参考：<a href="https://www.clashverge.dev/guide/profile.html">Clash Verge Rev 订阅管理</a> · <a href="https://wiki.metacubex.one/config/proxy-groups/">Mihomo 策略组文档</a></p>
+
+
+    <h2>常见问题</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <strong>GitHub 上哪个链接能用于 Clash 订阅？</strong>
+        <p>使用本页的 YAML 原始文件网址。如果打开后是带文件目录的 GitHub 网页，或只有一长串 Base64 字符，就不是本页提供的 Clash 配置。</p>
+      </div>
+      <div class="faq-item">
+        <strong>导入后为什么仍然直连？</strong>
+        <p>先检查当前启用的配置，再看「选择出口」是否选中了 DIRECT。规则模式下，匹配直连规则的请求不会走所选节点；请在连接记录中核对具体请求。</p>
+      </div>
+      <div class="faq-item">
+        <strong>能否把这份 YAML 当作代理集合导入？</strong>
+        <p>这是含有节点、策略组和规则的完整配置。若只想给已有规则添加节点，应先确认客户端对代理集合的格式要求，不要直接覆盖原配置。</p>
+      </div>
+    </div>
 
     <h2>安全提醒</h2>
 <ul>
       <li>Clash / Mihomo 配置适合规则分流测试，节点不可用时先更新订阅。</li>
-      <li>不同客户端内核版本不同，遇到解析失败可以升级客户端或改用通用订阅。</li>
+      <li>切换配置会影响分流规则，测试前先保留自己的配置。不要通过来源不明的节点处理敏感信息。</li>
     </ul>
-
-    <h2>固定订阅地址</h2>
-    <table>
-      <tbody>
-        <tr><th>Base64 通用订阅</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt</code></td></tr>
-        <tr><th>Clash / Mihomo YAML</th><td><code>https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml</code></td></tr>
-      </tbody>
-    </table>
-
-    <h2>相关关键词</h2>
-    <div class="tag-list">
-      <span class="tag">Clash 节点</span>
-      <span class="tag">Mihomo 节点</span>
-      <span class="tag">free Clash nodes</span>
-      <span class="tag">Clash Meta</span>
-      <span class="tag">Stash</span>
-    </div>
 
     <h2>相关教程</h2>
     <p>
@@ -212,18 +225,6 @@
 
     <h2>按客户端和格式继续查看</h2>
     <p><a href="free-nodes.html">免费节点订阅使用指南：导入、更新与测试</a> · <a href="free-proxy-nodes.html">免费代理节点订阅链接：Base64 与 Clash / Mihomo YAML</a> · <a href="v2ray-nodes.html">免费 V2Ray 节点订阅链接</a> · <a href="shadowrocket-account.html">Shadowrocket 小火箭账号</a></p>
-
-    <h2>常见问题</h2>
-    <div class="faq-list">
-      <div class="faq-item">
-        <strong>Clash 和 Mihomo 可以用同一个订阅吗？</strong>
-        <p>多数情况下可以。Mihomo 是 Clash Meta 后续生态，通常兼容 YAML 配置。</p>
-      </div>
-      <div class="faq-item">
-        <strong>Clash 节点导入后为什么不能用？</strong>
-        <p>常见原因是节点已失效、网络环境不通、客户端版本过旧或规则模式配置不完整。</p>
-      </div>
-    </div>
 
     <footer>
       <p><a href="../">返回首页</a> · <a href="https://github.com/zhuhaiuk/free-nodes">GitHub 仓库</a> · <a href="../competitors.html">竞品对比</a></p>
