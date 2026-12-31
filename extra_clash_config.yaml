@@ -1,30 +1,4 @@
 proxies:
-- name: BR - zhuhai.uk 01
-  type: vless
-  server: 151.243.137.69
-  port: 443
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
-- name: LV - zhuhai.uk 01
-  type: vless
-  server: 31.76.104.19
-  port: 2083
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
-  udp: true
-  network: ws
-  tls: true
-  servername: onecloudstream.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: "/vless-ws"
 - name: GB - zhuhai.uk 01
   type: vless
   server: 201.24.113.15
@@ -43,6 +17,4 @@ proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - BR - zhuhai.uk 01
-  - LV - zhuhai.uk 01
   - GB - zhuhai.uk 01
