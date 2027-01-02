@@ -1,35 +1,7 @@
 proxies:
-- name: US - zhuhai.uk 05
+- name: US - zhuhai.uk 07
   type: vless
-  server: 151.101.1.242
-  port: 443
-  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
-  udp: true
-  network: ws
-  tls: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: firefox
-  ws-opts:
-    path: "/ws"
-    headers:
-      Host: piracy-android.video-streams.org
-- name: US - zhuhai.uk 04
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
-  udp: true
-  network: ws
-  tls: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: "/ws"
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: CL - zhuhai.uk 01
-  type: vless
-  server: 207.210.103.16
+  server: 38.91.106.78
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -37,27 +9,42 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: DE - zhuhai.uk 01
+- name: US - zhuhai.uk 04
   type: vless
-  server: 48.102.236.10
-  port: 2083
-  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  network: ws
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: speedtestmark.com
+  servername: cloudflare.com
   client-fingerprint: chrome
-  ws-opts:
-    path: "/vless-ws"
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: US - zhuhai.uk 06
+  type: vless
+  server: 68.67.199.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: EXTRA-LIVE
   type: select
   proxies:
-  - US - zhuhai.uk 05
+  - US - zhuhai.uk 07
   - US - zhuhai.uk 04
-  - CL - zhuhai.uk 01
-  - DE - zhuhai.uk 01
+  - US - zhuhai.uk 06
